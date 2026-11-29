@@ -1,6 +1,6 @@
 # Reglas del canal «Alucínate con el mundo»
 
-Reglas fijadas por Luis. Se aplican a todos los vídeos (largos y Shorts). Última actualización: 2026-11-22.
+Reglas fijadas por Luis. Se aplican a todos los vídeos (largos y Shorts). Última actualización: 2026-11-29.
 
 ## Proceso
 
@@ -40,6 +40,16 @@ Reglas fijadas por Luis. Se aplican a todos los vídeos (largos y Shorts). Últi
 11. **Subtítulos siempre:** quemados en el vídeo y además el `.srt` aparte. En el largo, frases de 1 o 2 líneas abajo; en los Shorts, palabra a palabra.
 12. **Tema visual:** `montaje/src/tema.js` (paleta y tipografía) y la identidad en `logo/final-2026-11-18/`. Tipografía Outfit pendiente del sí de Luis a la descarga.
 13. **Audio final:** −14 LUFS y pico ≤ −1 dB.
+
+## Retención y crecimiento (Luis, 29-nov-2026: «aplica las mejoras», meta: monetizar cuanto antes)
+
+Salen del informe `informes/2026-11-29-metricas-del-canal.md` (YouTube Analytics: nadie pasa de 30 s de visionado medio y los largos no reciben visitas desde los Shorts).
+
+14. **Gancho en el primer segundo:** la primera frase del Short ya es la sorpresa (objeto cotidiano + cifra o giro: «Sin Einstein, tu GPS fallaría 10 km cada día»), nunca contexto. El texto en pantalla del primer fotograma dice lo mismo en 3-5 palabras.
+15. **Regancho a los 20-25 s en cada Short:** un segundo dato o giro («Pero lo más loco es…», «Y aquí viene lo peor…») justo donde hoy se va la gente. En la tabla de escenas del guion se marca esa fila con **REGANCHO**.
+16. **Cada Short lleva a un largo:** el guion dice a qué largo lleva; `publicacion.json` guarda la carpeta en `"largo"`; en Studio se pone el «Vídeo relacionado» (la API no deja hacerlo); y `subida/comentar.py` publica el comentario del canal con la pregunta y el enlace al largo en cuanto el vídeo (y su largo) son públicos.
+17. **Comentario del canal en todos los vídeos:** pregunta («¿Lo sabías? Comenta "No puede ser" o "Ya lo sabía"»), enlace al largo y créditos. Se fija a mano en Studio o la app (la API no deja fijar). Los comentarios de la gente se contestan en las primeras 24 h.
+18. **Títulos:** algo que el espectador tiene o hace + una cifra o sorpresa concreta. Se evitan las preguntas que ya ha hecho todo el nicho («¿qué pasaría si…?», «por qué la IA…») salvo que lleven un dato inesperado.
 
 ## Comprobación automática en cada render
 
