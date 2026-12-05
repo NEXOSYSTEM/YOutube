@@ -21,7 +21,7 @@
 
 ## BLOQUE 0 · Gancho (0:00–0:30)
 
-> En Latinoamérica hay ranas que pueden matar a diez personas, arañas que entran en tu casa y serpientes de tres metros. Hoy vamos a ver el animal más peligroso de cada país. Pero te adelanto algo: el número uno de todos no está en la selva. Seguramente lo tienes en tu casa ahora mismo. Y el año pasado, en las Américas, mató a más gente que todos los demás juntos.
+> En Latinoamérica hay ranas que pueden matar a diez personas, arañas que entran en tu casa y serpientes de tres metros. Hoy vamos a ver el animal más peligroso de cada país. Pero te adelanto algo: el número uno de todos no está en la selva. Seguramente lo tienes en tu casa ahora mismo. Y en dos mil veinticuatro, solo en las Américas, enfermó a más de doce millones de personas.
 
 | # | Qué se ve | Rótulo |
 |---|---|---|
@@ -149,7 +149,7 @@
 
 ## BLOQUE 12 · El más peligroso de todos
 
-> Y ahora, el número uno. El animal más peligroso de Latinoamérica no está en un solo país: está en casi todos. Es el mosquito Aedes aegypti, el del dengue. En dos mil veinticuatro hubo en las Américas más de doce millones y medio de casos de dengue, un récord, y más de siete mil setecientas muertes. Más que todos los animales de este vídeo juntos. Y no vive en la selva: pone sus huevos en el agua limpia de tu casa. Un plato de maceta, una botella, un cubo. Por eso la mejor defensa no es un antiveneno: es vaciar el agua.
+> Y ahora, el número uno. El animal más peligroso de Latinoamérica no está en un solo país: está en casi todos. Es el mosquito Aedes aegypti, el del dengue. En dos mil veinticuatro hubo en las Américas más de doce millones y medio de casos de dengue, un récord, y más de siete mil setecientas muertes. Ningún otro animal de este vídeo enferma a tanta gente en un solo año. Y no vive en la selva: pone sus huevos en el agua limpia de tu casa. Un plato de maceta, una botella, un cubo. Por eso la mejor defensa no es un antiveneno: es vaciar el agua.
 
 | # | Qué se ve | Rótulo |
 |---|---|---|

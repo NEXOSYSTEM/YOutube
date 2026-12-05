@@ -179,3 +179,19 @@ Hay 9 guiones ya escritos que nunca se produjeron (carpeta `guiones/2026-11-22-s
 **Largo de la semana (uno solo, 7-8 min):** **«El animal más peligroso de cada país de Latinoamérica»**, con mapa en la miniatura. Es el formato «de cada…» con más outliers del estudio del 22-nov y apunta al 70 % de nuestro público. Se puede rehacer a partir del guion del largo del continente (`largo-25-continente-cambios.md`). Publicarlo el miércoles 9 y enlazarlo desde los Shorts del lunes, jueves y sábado.
 
 **Qué medir el 13-dic:** Shorts de 60-90 s frente a los anteriores (likes, «se quedaron», segundos vistos); retención en el segundo 5-12; visualizaciones del largo con Shorts enlazados (objetivo: más de 100); suscriptores (objetivo: 45).
+
+## 5. Horarios (añadido el 5-dic por la noche)
+
+**Nuestro público (Studio → Audiencia → Horas de actividad, últimos 28 días, hora de España):** el pico entre semana va de las 20:00 a las 23:00; el sábado empieza a las 18:00 y el domingo a las 17:00. De 5:00 a 13:00 casi no hay nadie conectado.
+
+**Competencia:** hora de subida de los 80 Shorts con más visualizaciones diarias del estudio (máximo 4 por canal; fecha de subida pública de cada vídeo), en hora de España:
+
+| Franja (España) | Shorts | Equivale en México |
+|---|---|---|
+| 18:00-21:59 | **30 (38 %)**, la hora más repetida es las 20:00 | 11:00-14:59 |
+| 0:00-7:59 | 20 (25 %) | 17:00-00:59 del día anterior (canales centrados en Latinoamérica) |
+| 14:00-17:59 | 15 (19 %) | 7:00-10:59 |
+| 22:00-23:59 | 11 (14 %) | 15:00-16:59 |
+| 8:00-13:59 | 4 (5 %) | 1:00-6:59 |
+
+**Conclusión:** las dos fuentes coinciden: los Shorts que más funcionan salen entre las 18:00 y las 22:00 de España, sobre todo a las 20:00, justo cuando se conecta nuestro público. Por eso la propuesta es publicar de lunes a viernes a las 19:00, el sábado a las 17:00 y el domingo a las 16:00 (1 hora antes del pico), o justo en el pico (20:00 / 18:00 / 17:00).
