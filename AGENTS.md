@@ -16,3 +16,4 @@ Reglas obligatorias (detalle en `REGLAS-DEL-CANAL.md`):
 10. Actualiza `ESTADO.md` en tareas largas y avisa a Luis al empezar, al terminar y si algo falla.
 11. Nunca subas al repo `credenciales/`, `herramientas/claves-stock.txt`, tokens ni material pesado.
 12. Planos con IA: Veo (Gemini) solo para escenas concretas; reglas, cuota y registro en `docs/veo.md`. Archivar cada clip con `herramientas/veo/archivar.py`.
+13. Estilo visual según el tema (reglas 19-21 de `REGLAS-DEL-CANAL.md`, Luis 5-dic-2026): tecnología = isométrico 2,5D en fondo negro (formato D); animales = vídeo real entero + láminas `colored-pencil`/`telestrator` como complemento (máx. 20 %); geografía y Latinoamérica = `map-explainer`; historia = `archive-lighttable` + `vintage-collage` + `engraving`; Shorts con subtítulos karaoke. Catálogo en `estilos/`.
