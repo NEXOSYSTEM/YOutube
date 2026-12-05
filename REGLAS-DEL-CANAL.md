@@ -36,6 +36,24 @@ Reglas fijadas por Luis. Se aplican a todos los vídeos (largos y Shorts). Últi
 12. **Tema visual:** `montaje/src/tema.js` (paleta y tipografía) y la identidad en `logo/final-2026-11-18/`. Tipografía Outfit pendiente del sí de Luis a la descarga.
 13. **Audio final:** −14 LUFS y pico ≤ −1 dB.
 
+## Estilos visuales por tipo de pieza (Luis, 5-dic-2026: «elige el mejor para cada uno y ponlo como regla»)
+
+Salen de la biblioteca de estilos (`estilos/README.md`: lemo-opuscar y mg-styles-15). Cada guion indica en su tabla de escenas qué estilo lleva cada escena.
+
+19. **Estilo fijo según el tema:**
+
+| Tipo de pieza | Base del vídeo | Complementos (escenas de 3-8 s) |
+|---|---|---|
+| **Tecnología** (Shorts y largos) | Formato D: `iso-infographic` / mg nº 02 *Isométrico 2,5D* sobre fondo negro, cámara lenta continua, subtítulos en dos niveles | `glass-product` (el objeto: móvil, chip, router) · `thermal-camera` (calor, energía) · mg nº 08 *HUD* (vistas desde arriba, redes, antenas) |
+| **Animales** | Vídeo real del animal ENTERO (reglas 6-6d). Los estilos nunca sustituyen al animal | `colored-pencil` (anatomía, fichas y lo que no tiene vídeo libre) · `telestrator` (señalar una parte sobre el vídeo real) · `microscope` (lo diminuto) · `pip-simulation` (contagios, depredador y presa) · `dark-documentary` (sonar y profundidad en el océano) |
+| **Geografía y Latinoamérica** | Vídeo real del lugar + `map-explainer` (globo 3D que vuela al lugar) como hilo | `satellite-briefing` (antes y después, cambios del terreno) · `lidar-survey` (ruinas bajo la selva) |
+| **Historia** | `archive-lighttable` + `vintage-collage` con archivo de dominio público | `engraving` (escenas sin imagen de la época, en lugar de IA) · `newsreel` (solo 1900-1950) · `map-explainer` (rutas y fronteras) |
+| **Todos los Shorts** (salvo tecnología) | Subtítulos karaoke palabra a palabra (motor de pdoom-video) + rótulos «#5…#1» en mg nº 15 *Rótulos de variedades* | — |
+| **Todos los largos** | Tarjeta de capítulo mg nº 11 *Bauhaus* (1 s) | `double-exposure` para el gancho |
+
+20. **Plantillas antes que escenas nuevas:** `map-explainer`, isométrico en negro, lámina `colored-pencil` y subtítulos karaoke se hacen una vez como componentes de Remotion (vía B del catálogo) y se reutilizan. El resto, como escena suelta renderizada a MP4 sin audio (vía A). Así se mantiene el objetivo de 15 min por largo.
+21. **Límites:** en animales, los complementos ocupan como mucho el 20 % del tiempo. Nada de Clawd ni de la canción de P(doom); los prompts ajenos sin licencia solo como inspiración. La IA (Veo o imágenes) solo si ningún estilo hecho con código sirve, y entonces se marca «contenido alterado o sintético». La animación hecha con código no se marca, salvo que parezca real.
+
 ## Comprobación automática en cada render
 
 `montaje/render.sh` ejecuta `montaje/scripts/comprobar.py` antes de renderizar y **se detiene** si:

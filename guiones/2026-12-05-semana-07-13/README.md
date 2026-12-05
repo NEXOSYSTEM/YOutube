@@ -12,6 +12,24 @@
 4. **Títulos con algo tuyo + sorpresa** y, en tecnología, «celular» además de «móvil».
 5. **Un solo largo**, en formato «el … de cada país» con mapa, enlazado desde 3 Shorts con «Vídeo relacionado» (lo pone Luis en Studio, o Claude por el navegador si Luis lo pide).
 
+## Estilos de la biblioteca (adaptado el 5-dic)
+
+Luis pidió aplicar la [biblioteca de estilos](../../estilos/README.md) a estos guiones. Cada guion tiene al final una tabla «Estilos de la biblioteca» con la escena, el estilo y qué se hace.
+
+| Pieza | Estilos |
+|---|---|
+| Lun 7 · pájaros | Vídeo real + `telestrator` (uña del avestruz) + lámina `colored-pencil` (uña del casuario) |
+| Mar 8 · cargar de noche | Formato D: `iso-infographic` / isométrico 2,5D en negro (base) + `thermal-camera` + `glass-product` |
+| Mié 9 · Short Latinoamérica | Vídeo real + `map-explainer` (globo 3D de país en país) + `satellite-briefing` (Uyuni) |
+| Mié 9 · largo | Vídeo real + `map-explainer` (hilo de todo el vídeo) + fichas `colored-pencil` + `microscope` (Chagas) + `pip-simulation` (dengue) + `double-exposure` (gancho) |
+| Jue 10 · hipopótamo | Vídeo real + `telestrator` (150°) + cráneo `colored-pencil` + vector plano |
+| Vie 11 · modo avión | Formato D: `lowpoly-island` / isométrico 2,5D en negro (base) + HUD (antenas) |
+| Sáb 12 · profundidades | Vídeo NOAA + sonar `dark-documentary` + láminas `colored-pencil` (pez gota, ojos tubulares) + `engraving` + transiciones líquidas |
+| Dom 13 · nombres | `archive-lighttable` + `vintage-collage` + `engraving` (sustituye a la IA) + `map-explainer` |
+| Todos los Shorts | Subtítulos karaoke palabra a palabra (pdoom-video) y rótulos de variedades (mg nº 15); los 2 de tecnología, subtítulos en dos niveles del formato D |
+
+**Para no pasarnos de tiempo** (un estilo nuevo lleva 30-60 min de agente), se hacen 4 plantillas que se reutilizan toda la semana: `map-explainer` (3 piezas), isométrico en negro (2 piezas), lámina `colored-pencil` (4 piezas) y subtítulos karaoke (7 piezas). El resto son escenas sueltas de 3-8 s.
+
 ## Calendario
 
 | Día | Pieza | Tema | Título | Base | Archivo |
@@ -30,7 +48,7 @@
 **Rotación:** no se repite tema dos días seguidos en los Shorts (animales, tecnología, planeta, animales, tecnología, animales, historia).
 
 **Voz:** unos 10.500 caracteres (largo ≈7.800 + 7 Shorts ≈1.100 cada uno). Con Flash v2.5, ≈5.300 créditos.
-**Veo:** no se usa. Solo el Short del domingo lleva 1 ilustración IA de época (marcar «contenido alterado o sintético»).
+**Veo e IA:** no se usan. Ninguna pieza necesita la marca de contenido sintético (la animación hecha con código no cuenta si no parece real).
 **Material:** vídeo real con licencia comercial de cada animal y lugar (Pixabay, Wikimedia, NOAA, NASA, CDC), animales siempre ENTEROS; animación 3D propia (Remotion + @remotion/three) en los 2 de tecnología; mapas propios.
 **Render:** con la GPU del M4.
 

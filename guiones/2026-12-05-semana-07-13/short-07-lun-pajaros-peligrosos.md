@@ -8,7 +8,7 @@
 |---|---|
 | **Título** | Los 5 pájaros más PELIGROSOS del mundo 🦅⚠️ |
 | **Duración** | ≈70 s · vertical 9:16 |
-| **Estilo** | 100 % vídeo real con licencia, cada pájaro ENTERO · rótulo «#5 … #1» con el nombre · 1 gráfico propio (uña del casuario a escala) |
+| **Estilo** | 100 % vídeo real con licencia, cada pájaro ENTERO · rótulos «#5 … #1» animados (mg nº 15) · 2 escenas de la biblioteca: `telestrator` sobre el vídeo real y lámina `colored-pencil` de la uña del casuario · subtítulos karaoke |
 | **Miniatura** | Casuario entero de frente, cabeza azul y casco a la vista. Una palabra grande en blanco: **PÁJAROS** |
 | **Descripción (1.ª línea)** | ¿Lo sabías? Comenta «No puede ser» o «Ya lo sabía» 👇 |
 
@@ -27,3 +27,15 @@
 | 7 | 1:04–1:10 | Casuario entero de perfil, plano quieto | «¿“No puede ser” o “Ya lo sabía”? 👇» | `cassowary` |
 
 **Fuentes:** cisne: muerte de Anthony Hensley, Des Plaines (Illinois), abril de 2012 (Chicago Tribune / AP). Búho real: ataques en Purmerend (Países Bajos), 2022 (NOS / BBC). Emú: Australian Museum (≈50 km/h; ver Short del 27). Avestruz: San Diego Zoo Wildlife Alliance (100-160 kg; garra de unos 10 cm en el dedo mayor). Casuario: Kofron (2003), *Memoirs of the Queensland Museum*; San Diego Zoo (uña de 12 cm); muerte de Marvin Hajos, Gainesville (Florida), 12-abr-2019.
+
+## Estilos de la biblioteca (adaptado el 5-dic, a petición de Luis)
+
+Estilos del catálogo `estilos/` (lemo-opuscar y mg-styles-15). Cada uno se hace como escena suelta renderizada a MP4 sin audio y entra en Remotion como un clip más (vía A del catálogo). La voz, los subtítulos, el logo y la música se ponen en Remotion como siempre. Los animales siguen saliendo en vídeo real y ENTEROS: los estilos solo complementan.
+
+| Escena | Estilo | Qué se hace |
+|---|---|---|
+| 1 · gancho | Vídeo real | Montaje rápido; el destello del casuario lleva un trazo `telestrator` (círculo rojo dibujado a mano sobre la uña) |
+| 5 · avestruz | `telestrator` sobre vídeo real | Se dibuja a mano, encima del vídeo, la flecha a la uña de 10 cm mientras patea |
+| 6 · casuario | `colored-pencil` (lámina científica a lápiz) | Sustituye al «gráfico de la uña a escala»: la pata del casuario dibujada a lápiz de color, con la uña de 12 cm junto a un cuchillo de cocina a escala. 4 s, luego vuelve el vídeo real |
+
+**Subtítulos:** palabra a palabra tipo karaoke (motor de pdoom-video, MIT) con los rótulos «#5…#1» en estilo mg nº 15 *Rótulos de variedades (9:16)*.

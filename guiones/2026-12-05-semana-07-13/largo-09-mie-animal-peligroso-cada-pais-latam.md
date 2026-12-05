@@ -10,7 +10,7 @@
 | **Títulos alternativos** | «El animal más PELIGROSO de cada país de Latinoamérica» · «¿Cuál es el animal más peligroso de TU país?» |
 | **Duración objetivo** | ≈6,8 min (≈1.290 palabras a x1,25 más intro y pausas) |
 | **Estructura** | Gancho (el n.º 1 vive en tu casa) → intro lupa → 11 países de norte a sur sobre un mapa que se va coloreando → reenganche a mitad → el más peligroso de todos → extra para España → cierre con pregunta |
-| **Estilo** | Vídeo real con licencia de cada animal, ENTERO · mapa propio de Latinoamérica (cada país se ilumina y su animal aparece encima) · ficha animada por animal (tamaño, veneno, dónde vive) · gráficos propios para las cifras · sin Veo |
+| **Estilo** | Vídeo real con licencia de cada animal, ENTERO, como base · `map-explainer` como hilo del vídeo (globo 3D de Latinoamérica que vuela al país y lo ilumina; el animal aparece encima) · láminas `colored-pencil` para las fichas · `microscope` para el Chagas · `pip-simulation` para el dengue · sin Veo |
 | **Miniatura** | Mapa de Latinoamérica en claro, cada país con su animal entero encima (alacrán, rana dorada, anaconda, araña, vinchuca, yarará…) y un mosquito enorme en el centro. Texto en 2 colores arriba: «EL MÁS PELIGROSO» en blanco + «DE CADA PAÍS» en amarillo |
 | **Descripción (1.ª línea)** | ¿Cuál es el animal que más miedo da en tu país? 👇 Dime desde dónde me ves |
 | **Capítulos** | 0:00 Gancho · 0:30 México · 1:05 Cuba · 1:35 Costa Rica · 2:10 Colombia · 2:45 Venezuela · 3:25 Perú · 3:50 Ecuador · 4:25 Brasil · 5:10 Bolivia · 5:45 Chile · 6:20 Argentina · 6:50 El más peligroso de todos · 7:25 España · 7:40 Cierre (se ajustan tras el montaje) |
@@ -191,3 +191,17 @@
 - Chile: Ministerio de Salud de Chile (*Loxosceles laeta*, loxoscelismo cutáneo y visceral; recomendaciones).
 - Argentina: Ministerio de Salud de la Nación, *Guía de prevención, diagnóstico, tratamiento y vigilancia epidemiológica de los envenenamientos por ofidios* (2014): las yararás (*Bothrops*) causan la mayoría de los envenenamientos.
 - Dengue: OPS, informes de situación de 2024 (récord de 12,6 millones de casos y 7.713 muertes en las Américas).
+
+## Estilos de la biblioteca (adaptado el 5-dic, a petición de Luis)
+
+Estilos del catálogo `estilos/` (lemo-opuscar y mg-styles-15). Cada uno se hace como escena suelta renderizada a MP4 sin audio y entra en Remotion como un clip más (vía A del catálogo). La voz, los subtítulos, el logo y la música se ponen en Remotion como siempre. Los animales siguen saliendo en vídeo real y ENTEROS: los estilos solo complementan.
+
+| Escena | Estilo | Qué se hace |
+|---|---|---|
+| 0 · gancho | `double-exposure` | Silueta de Latinoamérica con los animales dentro en doble exposición; al final, la silueta de una casa con un zumbido (el n.º 1 sin mostrarlo) |
+| Todos los países · mapa | `map-explainer` | La misma escena para los 11 países: globo → país iluminado → animal encima. Se hace una vez como plantilla de Remotion (vía B) y se reutiliza en el Short del 9 y el del 13 |
+| Fichas de animal (1.4 y equivalentes) | `colored-pencil` | Cada ficha (tamaño, veneno, dónde vive) es una lámina a lápiz de color del animal entero con 3 datos. 4-5 s, después vuelve el vídeo real |
+| 4 · rana dorada | `colored-pencil` + gráfico | Lámina de la rana con las glándulas de la piel marcadas; la cifra «≈10 personas» en siluetas |
+| 9 · vinchuca | `microscope` | Del insecto a la gota de sangre al microscopio, donde nada el parásito (*Trypanosoma cruzi*). 5 s |
+| 12 · mosquito | `pip-simulation` | Simulación de puntitos: un plato con agua → huevos → mosquitos → contagios que se extienden por el mapa hasta los 12,6 millones. 8 s, cierra el bloque antes de «vacía el agua» |
+| Capítulos | mg nº 11 *Bauhaus geométrico* | Tarjeta de 1 s con la bandera y el nombre del país al empezar cada bloque |

@@ -6,7 +6,7 @@
 |---|---|
 | **Título** | ¿Qué pasa DE VERDAD si no pones el modo avión? ✈️📱 |
 | **Duración** | ≈65 s · vertical 9:16 |
-| **Estilo** | Formato D (3D isométrico sobre fondo negro: el avión, las ondas del móvil y las antenas del suelo) + clips de stock de cabina, pasajeros y despegue |
+| **Estilo** | Formato D con la biblioteca: `lowpoly-island` / mg nº 02 *Isométrico 2,5D* sobre fondo negro (avión, ondas y antenas) como base · mg nº 08 *HUD* para la vista desde 10.000 m · stock solo en 1, 2 y 8 · subtítulos en dos niveles (formato D) |
 | **Miniatura** | Móvil con el icono del avión tachado, de fondo una cabina de pilotos. Una palabra grande en blanco: **¿SE CAE?** |
 | **Descripción (1.ª línea)** | ¿Tú lo pones siempre? Comenta «Siempre» o «Nunca» 👇 |
 
@@ -26,3 +26,13 @@
 | 8 | 1:00–1:05 | Ventanilla, móvil con el icono del avión | «¿Siempre o nunca? 👇» | Stock con licencia |
 
 **Fuentes:** FAA, *Expanding Use of Passenger Portable Electronic Devices* (2013) y FCC (la prohibición de usar móviles en vuelo en EE. UU. es para evitar interferencias con las redes del suelo). EASA (2014, uso de dispositivos en modo avión durante todo el vuelo). Comisión Europea, Decisión de Ejecución (UE) 2022/2324 (5G a bordo con pico-celdas en el avión). Interferencia audible GSM («GSM buzz») en auriculares de cabina: informes de pilotos recogidos por la FAA/NASA ASRS. *No* se dice que haya causado accidentes.
+
+## Estilos de la biblioteca (adaptado el 5-dic, a petición de Luis)
+
+Estilos del catálogo `estilos/` (lemo-opuscar y mg-styles-15). Cada uno se hace como escena suelta renderizada a MP4 sin audio y entra en Remotion como un clip más (vía A del catálogo). La voz, los subtítulos, el logo y la música se ponen en Remotion como siempre. 
+
+| Escena | Estilo | Qué se hace |
+|---|---|---|
+| 3, 4, 5 y 7 · el avión | `lowpoly-island` / mg nº 02 | Avión low-poly isométrico sobre negro; las ondas del móvil crecen como anillos; dentro, 200 puntitos; al final, la antena pequeña a bordo. Una sola escena reutilizada |
+| 6 · antenas del suelo | mg nº 08 *HUD* | Vista desde arriba con estética de radar/HUD: el avión cruza el mapa (Natural Earth, dominio público) y se dibujan líneas a muchas antenas a la vez, con contador |
+| 4 · zumbido | onda de sonido | La onda «ti-ti-ti» se ve como forma de onda que entra en los cascos (vector plano) |

@@ -6,7 +6,7 @@
 |---|---|
 | **Título** | 5 lugares de Latinoamérica que parecen de OTRO PLANETA 🌎 |
 | **Duración** | ≈70 s · vertical 9:16 |
-| **Estilo** | Top 5 · vídeo real de cada lugar (dron/stock con licencia) + mapa propio de Latinoamérica con punto rojo que salta de país en país |
+| **Estilo** | Top 5 · vídeo real de cada lugar (dron/stock con licencia) + `map-explainer` (globo 3D que vuela de país en país) · `satellite-briefing` para el n.º 1 · subtítulos karaoke |
 | **Miniatura** | Caño Cristales en rojo intenso. Una palabra grande en blanco: **¿MARTE?** |
 | **Descripción (1.ª línea)** | ¿Cuál visitarías? Comenta el número 👇 ¿Y desde qué país me ves? |
 
@@ -26,3 +26,14 @@
 | 8 | 1:06–1:10 | Mosaico de los 5 lugares numerados | «¿Cuál visitarías? 👇» | — |
 
 **Fuentes:** UNESCO, Patrimonio Mundial «Parques Naturales de Ischigualasto / Talampaya» (fósiles del Triásico, ≈230 millones de años, con algunos de los dinosaurios más antiguos conocidos). ICMBio / Parque Nacional dos Lençóis Maranhenses (lagunas de agua de lluvia; peces como la traíra que sobreviven en el lodo). Parques Nacionales de Colombia, Caño Cristales (*Macarenia clavigera*, color de junio a noviembre). NASA Ames, pruebas de rovers en Atacama (ARADS, 2017-2019). USGS (salar de Uyuni, ≈10.500 km², el mayor del mundo).
+
+## Estilos de la biblioteca (adaptado el 5-dic, a petición de Luis)
+
+Estilos del catálogo `estilos/` (lemo-opuscar y mg-styles-15). Cada uno se hace como escena suelta renderizada a MP4 sin audio y entra en Remotion como un clip más (vía A del catálogo). La voz, los subtítulos, el logo y la música se ponen en Remotion como siempre. 
+
+| Escena | Estilo | Qué se hace |
+|---|---|---|
+| 2 y paso entre lugares | `map-explainer` | Sustituye al mapa plano: globo 3D de Latinoamérica; entre cada lugar la cámara vuela del anterior al siguiente y baja al punto rojo (3 s por salto). Es la misma plantilla que el largo y el Short del domingo |
+| 7 · Uyuni | `satellite-briefing` | Antes del vídeo real: vista de satélite del salar seco (blanco) y luego inundado (espejo), con fecha y coordenadas como en un informe. Imágenes de Landsat/Sentinel (dominio público / Copernicus) |
+
+**Subtítulos:** palabra a palabra tipo karaoke (motor de pdoom-video, MIT) con los rótulos «#5…#1» en estilo mg nº 15 *Rótulos de variedades (9:16)*.

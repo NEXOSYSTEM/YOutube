@@ -8,7 +8,7 @@
 |---|---|
 | **Título** | Si un hipopótamo BOSTEZA, aléjate 🦛 |
 | **Duración** | ≈60 s · vertical 9:16 |
-| **Estilo** | «No hagas esto» con vídeo real (hay mucho de hipopótamos; sin Veo). Rótulo final y comentario fijado con el enlace al largo del 25 |
+| **Estilo** | «No hagas esto» con vídeo real (sin Veo) · `telestrator` sobre el bostezo · lámina `colored-pencil` del cráneo · cifras en mg nº 03 *Vector plano* · subtítulos karaoke |
 | **Miniatura** | Hipopótamo entero con la boca abierta del todo. Una palabra grande en blanco: **CORRE** |
 | **Descripción (1.ª línea)** | ¿Lo sabías? Comenta «No puede ser» o «Ya lo sabía» 👇 |
 
@@ -29,3 +29,15 @@
 | 9 | 0:52–1:00 | Hipopótamo entero sumergiéndose | «¿El más mortal? Es diminuto ➜ vídeo largo» «¿“No puede ser” o “Ya lo sabía”? 👇» | `hippo submerging` |
 
 **Fuentes:** San Diego Zoo Wildlife Alliance y National Geographic (peso de hasta 3.000 kg, colmillos de hasta 50 cm, apertura de la boca de ≈150°, no nadan sino que caminan o se impulsan por el fondo); UICN (*Hippopotamus amphibius*). La cifra de unas 500 muertes al año es una estimación muy citada (BBC) y no se dice por no estar verificada.
+
+## Estilos de la biblioteca (adaptado el 5-dic, a petición de Luis)
+
+Estilos del catálogo `estilos/` (lemo-opuscar y mg-styles-15). Cada uno se hace como escena suelta renderizada a MP4 sin audio y entra en Remotion como un clip más (vía A del catálogo). La voz, los subtítulos, el logo y la música se ponen en Remotion como siempre. Los animales siguen saliendo en vídeo real y ENTEROS: los estilos solo complementan.
+
+| Escena | Estilo | Qué se hace |
+|---|---|---|
+| 2 · colmillos | `telestrator` | Sobre el vídeo real del bostezo se dibuja a mano el ángulo de 150° y se rodean los colmillos |
+| 2b (nuevo, 3 s) | `colored-pencil` | Cráneo de hipopótamo a lápiz con los colmillos de 50 cm junto a una regla. Luego vuelve el vídeo real |
+| 4 · peso | mg nº 03 *Vector plano* | El gráfico del coche pasa a vector plano animado: báscula con el hipopótamo entero y un coche al lado |
+
+**Subtítulos:** palabra a palabra tipo karaoke (motor de pdoom-video, MIT) con los rótulos «#5…#1» en estilo mg nº 15 *Rótulos de variedades (9:16)*.

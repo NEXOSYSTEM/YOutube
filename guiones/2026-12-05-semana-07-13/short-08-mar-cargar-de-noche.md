@@ -6,7 +6,7 @@
 |---|---|
 | **Título** | Cargar el celular por la noche NO lo estropea… pero esto sí 🔋 |
 | **Duración** | ≈70 s · vertical 9:16 |
-| **Estilo** | Formato D (metáfora 3D isométrica sobre fondo negro: la batería como un depósito con «bolitas» de litio que entran y salen) + clips de stock de un móvil cargando en la mesilla, bajo la almohada y al sol |
+| **Estilo** | Formato D con la biblioteca: `iso-infographic` / mg nº 02 *Isométrico 2,5D* sobre fondo negro (la batería como depósito con bolitas de litio) como base · `thermal-camera` para el calor · `glass-product` para el móvil del gancho · clips de stock solo en 1, 2 y 6 · subtítulos en dos niveles (formato D) |
 | **Miniatura** | Móvil enchufado en la mesilla, de noche, con una llama pequeña en la batería. Una palabra grande en blanco: **¿NOCHE?** |
 | **Descripción (1.ª línea)** | ¿Tú lo cargas de noche? Comenta «No puede ser» o «Ya lo sabía» 👇 (en la descripción poner «móvil» y «celular») |
 
@@ -26,3 +26,13 @@
 | 8 | 1:02–1:10 | Móvil en la mesilla, sin funda, ajuste «Carga optimizada» en pantalla | «¿Lo sabías? 👇» | Grabación recreada |
 
 **Fuentes:** Apple, «Baterías: cómo maximizar su rendimiento» y «Carga optimizada de la batería» (iOS 13 o posterior: espera en el 80 % y termina antes de la hora habitual de uso; temperatura ideal de uso 0-35 °C; cargar en un ambiente caliente o con ciertas fundas puede generar calor excesivo). Google, ayuda de Pixel, «Carga adaptable». Samsung, «Proteger batería». Battery University, BU-808 *How to Prolong Lithium-based Batteries* (el calor y la carga completa sostenida aceleran el desgaste; las descargas completas también).
+
+## Estilos de la biblioteca (adaptado el 5-dic, a petición de Luis)
+
+Estilos del catálogo `estilos/` (lemo-opuscar y mg-styles-15). Cada uno se hace como escena suelta renderizada a MP4 sin audio y entra en Remotion como un clip más (vía A del catálogo). La voz, los subtítulos, el logo y la música se ponen en Remotion como siempre. 
+
+| Escena | Estilo | Qué se hace |
+|---|---|---|
+| 1 · gancho | `glass-product` | Móvil de cristal girando despacio sobre negro con el cable enchufado; en la batería, «100 %». Sustituye al stock de la mesilla (más limpio y nuestro) |
+| 3, 4, 5 y 7 · el depósito | `iso-infographic` (mg nº 02, fondo negro) | Una sola escena isométrica que se reutiliza: depósito, válvula, reloj, termómetro y grietas. Cámara lenta continua, luz de color en la pieza clave (verde al cargar, rojo con el calor) |
+| 6 · almohada y salpicadero | `thermal-camera` sobre stock | Los clips de la almohada, la funda y el salpicadero pasan a «cámara térmica»: el móvil se ve en rojo-blanco. Explica el calor sin palabras |
