@@ -3,9 +3,17 @@
 <plist version="1.0">
 <dict>
   <key>Label</key><string>com.alucinate.tareas</string>
+  <!-- Lo lanza el python3.9 del sistema porque /bin/zsh no tiene permiso de macOS para el Escritorio (14-dic-2026) -->
   <key>ProgramArguments</key>
-  <array><string>/bin/zsh</string><string>__RAIZ__/herramientas/tareas-diarias.sh</string></array>
+  <array>
+    <string>/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/bin/python3.9</string>
+    <string>-c</string>
+    <string>import subprocess, sys; sys.exit(subprocess.call(["/bin/zsh", "__RAIZ__/herramientas/tareas-diarias.sh"]))</string>
+  </array>
+  <key>WorkingDirectory</key><string>__RAIZ__</string>
   <key>StartCalendarInterval</key><dict><key>Hour</key><integer>9</integer><key>Minute</key><integer>0</integer></dict>
   <key>RunAtLoad</key><false/>
+  <key>StandardOutPath</key><string>__RAIZ__/logs/tareas-diarias-launchd.log</string>
+  <key>StandardErrorPath</key><string>__RAIZ__/logs/tareas-diarias-launchd.log</string>
 </dict>
 </plist>

@@ -1,6 +1,6 @@
 #!/bin/zsh
 # Tarea del Mac (launchd, cada día a las 9:00). Instalar desde la raíz del proyecto:
-#   sed "s#__RAIZ__#$PWD#" herramientas/com.alucinate.tareas.plist > ~/Library/LaunchAgents/com.alucinate.tareas.plist && launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.alucinate.tareas.plist
+#   sed "s#__RAIZ__#$PWD#g" herramientas/com.alucinate.tareas.plist > ~/Library/LaunchAgents/com.alucinate.tareas.plist && launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.alucinate.tareas.plist
 # Ritmo (2026-11-19): 1 Short diario + 1 largo cada 2 días. Lunes y jueves: radar + aviso de que toca preparar el lote
 # de guiones (lunes → jue-dom, jueves → lun-mié). Todos los días: informes a las 48 h de lo publicado.
 # No carga ningún modelo ni deja nada en segundo plano; dura ~1 min.
