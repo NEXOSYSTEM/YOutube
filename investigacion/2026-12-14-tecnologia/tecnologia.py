@@ -3,6 +3,8 @@ y los últimos vídeos de los canales de tecnología pequeños/medianos que más
 Gasto ~2.600 unidades (24 búsquedas x 100 + listas baratas). Para si se acaba la cuota.
 Uso (desde la raíz Alucinateconelmundo):
   subida/.venv/bin/python investigacion/2026-12-14-tecnologia/tecnologia.py [--dias 60]
+  Solo los 7 largos que faltaron el 14-dic, sin pisar el JSON:
+  ... tecnologia.py --desde-busqueda 17 --salida tecnologia-largos.json
 Escribe investigacion/2026-12-14-tecnologia/tecnologia.json y muestra un resumen.
 """
 import argparse, datetime as dt, json, re, statistics as st, sys
@@ -68,12 +70,14 @@ def videos(yt, ids):
     return out
 
 def main():
-    p = argparse.ArgumentParser(); p.add_argument("--dias", type=int, default=60); a = p.parse_args()
+    p = argparse.ArgumentParser(); p.add_argument("--dias", type=int, default=60)
+    p.add_argument("--desde-busqueda", type=int, default=0, help="índice de la primera búsqueda (17 = solo los largos que faltaron)")
+    p.add_argument("--salida", default="tecnologia.json"); a = p.parse_args()
     yt = build("youtube", "v3", credentials=credenciales(), cache_discovery=False)
     ahora = dt.datetime.now(dt.timezone.utc)
     desde = (ahora - dt.timedelta(days=a.dias)).strftime("%Y-%m-%dT%H:%M:%SZ")
     origen = {}
-    for tema, q, dur in BUSQUEDAS:
+    for tema, q, dur in BUSQUEDAS[a.desde_busqueda:]:
         try:
             r = yt.search().list(part="id", q=q, type="video", order="viewCount", publishedAfter=desde,
                                  relevanceLanguage="es", videoDuration=dur, maxResults=50).execute()
@@ -107,7 +111,7 @@ def main():
         for v in videos(yt, ids):
             f = fila(v, "Canal:" + canales[cid]["nombre"], canales, ahora)
             if f: ultimos.append(f)
-    out = Path(__file__).resolve().parent / "tecnologia.json"
+    out = Path(__file__).resolve().parent / a.salida
     out.write_text(json.dumps(dict(generado=ahora.isoformat(), dias=a.dias, busqueda=filas, canales_estudiados=top,
                                    canales=canales, ultimos_de_canales=ultimos), ensure_ascii=False, indent=1))
     print(f"{len(filas)} vídeos de búsqueda y {len(ultimos)} de {len(top)} canales en {out}")
