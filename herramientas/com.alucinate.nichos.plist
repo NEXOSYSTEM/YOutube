@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>com.alucinate.nichos</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/bin/python3.9</string>
+    <string>__RAIZ__/herramientas/estudio_nichos.py</string>
+  </array>
+  <key>WorkingDirectory</key><string>__RAIZ__</string>
+  <key>StartCalendarInterval</key><dict><key>Hour</key><integer>9</integer><key>Minute</key><integer>15</integer></dict>
+  <key>RunAtLoad</key><false/>
+  <key>StandardOutPath</key><string>__RAIZ__/logs/estudio-nichos-launchd.log</string>
+  <key>StandardErrorPath</key><string>__RAIZ__/logs/estudio-nichos-launchd.log</string>
+</dict>
+</plist>

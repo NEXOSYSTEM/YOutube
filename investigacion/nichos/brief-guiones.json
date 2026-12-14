@@ -1,0 +1,572 @@
+{
+ "semana": "2026-12-08/2026-12-14",
+ "ranking_nichos": [
+  {
+   "nicho": "Geografía y países",
+   "pilar": true,
+   "nota": 54.9
+  },
+  {
+   "nicho": "Animales",
+   "pilar": true,
+   "nota": 45.7
+  },
+  {
+   "nicho": "Informática y tecnología",
+   "pilar": true,
+   "nota": 26.6
+  }
+ ],
+ "top_shorts": [
+  {
+   "id": "qiSpnNQuPHU",
+   "url": "https://youtu.be/qiSpnNQuPHU",
+   "titulo": "Habilidades INACREDITÁVEIS de Animais Que Vão Deixar Você Chocado",
+   "canal": "Arroizinho RCT",
+   "nicho": "Animales",
+   "vistas": 8420649,
+   "vph": 64447,
+   "x_media": 28.5,
+   "engagement_pct": 0.86
+  },
+  {
+   "id": "nxlagH-1awY",
+   "url": "https://youtu.be/nxlagH-1awY",
+   "titulo": "Terminó Durmiendo Rodeado De Tres Guepardos 😱 #shorts",
+   "canal": "Andrés Andel",
+   "nicho": "Competencia: Andrés Andel",
+   "vistas": 2218341,
+   "vph": 17813,
+   "x_media": 0.5,
+   "engagement_pct": 2.18
+  },
+  {
+   "id": "NqiQXdcGH-E",
+   "url": "https://youtu.be/NqiQXdcGH-E",
+   "titulo": "8 mitos sobre el autodelicioso.#supervivencia #curiosidades #sabiasque",
+   "canal": "Miguel ASSAL ",
+   "nicho": "Mitología",
+   "subs": 6470000,
+   "publicado": "2026-12-07T22:47:02Z",
+   "horas": 165,
+   "dur": 40,
+   "vistas": 1554270,
+   "likes": 58547,
+   "comentarios": 1587,
+   "vph": 9404,
+   "vph_ultimo_dia": 0,
+   "engagement_pct": 3.87,
+   "x_media": 0.5,
+   "nuevo_hoy": false
+  },
+  {
+   "id": "Bl5DckMMzEs",
+   "url": "https://youtu.be/Bl5DckMMzEs",
+   "titulo": "Atleta sin brazos ROMPE el récord mundial SIN tomar aire 🤯🏆",
+   "canal": "Jet Flow",
+   "nicho": "Récords y extremos",
+   "subs": 121000,
+   "publicado": "2026-12-09T04:08:51Z",
+   "horas": 136,
+   "dur": 23,
+   "vistas": 1210612,
+   "likes": 13804,
+   "comentarios": 437,
+   "vph": 8907,
+   "vph_ultimo_dia": 538,
+   "engagement_pct": 1.18,
+   "x_media": 0.9,
+   "nuevo_hoy": false
+  },
+  {
+   "id": "HR-1E_hMeUU",
+   "url": "https://youtu.be/HR-1E_hMeUU",
+   "titulo": "¡Este Camionero Por Fin Pudo Echarse Una Siesta! 🥹❤️ #shorts",
+   "canal": "Andrés Andel",
+   "nicho": "Competencia: Andrés Andel",
+   "subs": 3510000,
+   "publicado": "2026-12-12T22:06:34Z",
+   "horas": 46,
+   "dur": 25,
+   "vistas": 1182338,
+   "likes": 18454,
+   "comentarios": 100,
+   "vph": 25728,
+   "vph_ultimo_dia": 0,
+   "engagement_pct": 1.57,
+   "x_media": 0.3,
+   "nuevo_hoy": true
+  },
+  {
+   "id": "ySkVXc-zSBc",
+   "url": "https://youtu.be/ySkVXc-zSBc",
+   "titulo": "¡Pintó a su cabra como una cebra y ocurrió algo increíble! 🦓🐐😂 #shorts",
+   "canal": "Fact Talks with Kam",
+   "nicho": "Animales",
+   "subs": 70500,
+   "publicado": "2026-12-08T12:00:27Z",
+   "horas": 152,
+   "dur": 16,
+   "vistas": 1150687,
+   "likes": 0,
+   "comentarios": 10,
+   "vph": 7567,
+   "vph_ultimo_dia": null,
+   "engagement_pct": 0.0,
+   "x_media": 3.2,
+   "nuevo_hoy": true
+  },
+  {
+   "id": "oq-6LgOQWkw",
+   "url": "https://youtu.be/oq-6LgOQWkw",
+   "titulo": "Countries Without Empty Land !",
+   "canal": "Arun Goswami ",
+   "nicho": "Geografía y países",
+   "vistas": 752623,
+   "vph": 13564,
+   "x_media": 1.8,
+   "engagement_pct": 0.04
+  },
+  {
+   "id": "_3ZrIKKv2_M",
+   "url": "https://youtu.be/_3ZrIKKv2_M",
+   "titulo": "How India Saved Lakshadweep from Pakistan in Just 30 Minutes! 🇮🇳😱 #shorts #facts",
+   "canal": "Earthmines Education ",
+   "nicho": "Geografía y países",
+   "vistas": 665663,
+   "vph": 6103,
+   "x_media": 6.6,
+   "engagement_pct": 0.01
+  },
+  {
+   "id": "eOJ6bwpM5KQ",
+   "url": "https://youtu.be/eOJ6bwpM5KQ",
+   "titulo": "Does Russia + USA + India Fit Inside Africa?! 🇷🇺🇺🇸🇮🇳🤯 (True Size Map)",
+   "canal": "Mapsnap 2.0",
+   "nicho": "Geografía y países",
+   "vistas": 651543,
+   "vph": 4322,
+   "x_media": 12.8,
+   "engagement_pct": 0.21
+  },
+  {
+   "id": "_lB2bo-E8EI",
+   "url": "https://youtu.be/_lB2bo-E8EI",
+   "titulo": "Top 10 Largest Countries in the World 🌎 | Where Is Pakistan? #facts #mapping",
+   "canal": "AH GRID",
+   "nicho": "Geografía y países",
+   "vistas": 547189,
+   "vph": 4169,
+   "x_media": 3.1,
+   "engagement_pct": 0.01
+  },
+  {
+   "id": "tCuQ3o_luqw",
+   "url": "https://youtu.be/tCuQ3o_luqw",
+   "titulo": "La Extraña Prueba que Hacían a los Futuros Policías 😳 #shorts",
+   "canal": "Andrés Andel",
+   "nicho": "Competencia: Andrés Andel",
+   "subs": 3510000,
+   "publicado": "2026-12-12T15:35:10Z",
+   "horas": 52,
+   "dur": 30,
+   "vistas": 511998,
+   "likes": 7128,
+   "comentarios": 21,
+   "vph": 9756,
+   "vph_ultimo_dia": 0,
+   "engagement_pct": 1.4,
+   "x_media": 0.1,
+   "nuevo_hoy": true
+  },
+  {
+   "id": "vTb_eCAbMMo",
+   "url": "https://youtu.be/vTb_eCAbMMo",
+   "titulo": "10 weird things you didn't know about Sabrina carpenter #shorts",
+   "canal": "PanelCast",
+   "nicho": "Animales",
+   "vistas": 508646,
+   "vph": 4071,
+   "x_media": 0.6,
+   "engagement_pct": 5.63
+  },
+  {
+   "id": "b2hHaVOr4jM",
+   "url": "https://youtu.be/b2hHaVOr4jM",
+   "titulo": "What If China and Pakistan Suddenly Disappeared? 😱🌍 | #shorts",
+   "canal": "FactFleet",
+   "nicho": "Geografía y países",
+   "vistas": 477814,
+   "vph": 3206,
+   "x_media": 2.8,
+   "engagement_pct": 0.68
+  },
+  {
+   "id": "DKqVDJ_Rmeo",
+   "url": "https://youtu.be/DKqVDJ_Rmeo",
+   "titulo": "¡Todos Pensaban Que Estaba Interrumpiendo El Espectáculo! 😱👏 #shorts",
+   "canal": "Andrés Andel",
+   "nicho": "Competencia: Andrés Andel",
+   "vistas": 446188,
+   "vph": 3833,
+   "x_media": 0.1,
+   "engagement_pct": 1.22
+  },
+  {
+   "id": "e7OhVWXj06k",
+   "url": "https://youtu.be/e7OhVWXj06k",
+   "titulo": "As Séries Mais Famosas de Cada País! 🌎📺",
+   "canal": "Mapeando",
+   "nicho": "Geografía y países",
+   "vistas": 432903,
+   "vph": 4617,
+   "x_media": 0.6,
+   "engagement_pct": 1.31
+  },
+  {
+   "id": "CkNLrO3W4yo",
+   "url": "https://youtu.be/CkNLrO3W4yo",
+   "titulo": "Este Motociclista No Pudo Resistirse a la Ternura ❤️ #shorts",
+   "canal": "Andrés Andel",
+   "nicho": "Competencia: Andrés Andel",
+   "vistas": 413793,
+   "vph": 5060,
+   "x_media": 0.1,
+   "engagement_pct": 1.24
+  },
+  {
+   "id": "g8NH9jQEmQk",
+   "url": "https://youtu.be/g8NH9jQEmQk",
+   "titulo": "¡El Juez Le Pidió Algo Que Él No Quería Mostrar! 😳 #shorts",
+   "canal": "Andrés Andel",
+   "nicho": "Competencia: Andrés Andel",
+   "vistas": 389225,
+   "vph": 5230,
+   "x_media": 0.1,
+   "engagement_pct": 1.99
+  },
+  {
+   "id": "G-Z6dc8GP54",
+   "url": "https://youtu.be/G-Z6dc8GP54",
+   "titulo": "Do Russia + China + USA + Australia + UK Fit Inside Asia?! 🌏🇷🇺🇨🇳🇺🇸🇦🇺🇬🇧🤯 (True Size Map)",
+   "canal": "Mapsnap 2.0",
+   "nicho": "Geografía y países",
+   "vistas": 371651,
+   "vph": 2825,
+   "x_media": 7.3,
+   "engagement_pct": 0.28
+  },
+  {
+   "id": "_zRX67KHVwc",
+   "url": "https://youtu.be/_zRX67KHVwc",
+   "titulo": "E se cada país virasse o próprio nome? #curiosidades",
+   "canal": "Tio do Mapa",
+   "nicho": "Geografía y países",
+   "vistas": 367099,
+   "vph": 2941,
+   "x_media": 6.6,
+   "engagement_pct": 1.07
+  },
+  {
+   "id": "7HddHGNXn_U",
+   "url": "https://youtu.be/7HddHGNXn_U",
+   "titulo": "🤯 ¡ESTUVO A PUNTO DE MARCAR UN GOL DE RÉCORD MUNDIAL! ⚽🔥#Football #Soccer #Increible",
+   "canal": "futbolmania ",
+   "nicho": "Récords y extremos",
+   "subs": 46500,
+   "publicado": "2026-12-08T19:00:15Z",
+   "horas": 145,
+   "dur": 14,
+   "vistas": 364746,
+   "likes": 1629,
+   "comentarios": 25,
+   "vph": 2514,
+   "vph_ultimo_dia": 0,
+   "engagement_pct": 0.45,
+   "x_media": 5.0,
+   "nuevo_hoy": false
+  },
+  {
+   "id": "d3RNppXWl98",
+   "url": "https://youtu.be/d3RNppXWl98",
+   "titulo": "Do South America Europe + Antarctica +Greenland  Fit Inside Asia?! 🌏🌎🤯 (True Map Size)",
+   "canal": "Mapsnap 2.0",
+   "nicho": "Geografía y países",
+   "vistas": 348085,
+   "vph": 2899,
+   "x_media": 6.9,
+   "engagement_pct": 0.41
+  },
+  {
+   "id": "-wUJNbMxCdY",
+   "url": "https://youtu.be/-wUJNbMxCdY",
+   "titulo": "receta ancestral para nuestras gallinas #gallinas #receta #tips #curiosidades",
+   "canal": "Tu amigo avicultor ",
+   "nicho": "Comida y curiosidades",
+   "subs": 31200,
+   "publicado": "2026-12-09T22:11:17Z",
+   "horas": 118,
+   "dur": 16,
+   "vistas": 345444,
+   "likes": 1854,
+   "comentarios": 7,
+   "vph": 2931,
+   "vph_ultimo_dia": 0,
+   "engagement_pct": 0.54,
+   "x_media": 7.7,
+   "nuevo_hoy": false
+  },
+  {
+   "id": "Kb1OqdLcv0Q",
+   "url": "https://youtu.be/Kb1OqdLcv0Q",
+   "titulo": "What If Countries Grew or Shrunk Based on Their Population? | India, China & Russia Would Shock You!",
+   "canal": "Map Kahani",
+   "nicho": "Geografía y países",
+   "vistas": 319715,
+   "vph": 2178,
+   "x_media": 2.2,
+   "engagement_pct": 0.81
+  },
+  {
+   "id": "vNQlaQbtVNs",
+   "url": "https://youtu.be/vNQlaQbtVNs",
+   "titulo": "दुनिया के 8 सबसे अनोखे रिकॉर्ड वाले देश! 8वाँ सबको पता है 🌍😲 #america #papuanewguinea #russia",
+   "canal": "AADITYA MAPS",
+   "nicho": "Geografía y países",
+   "vistas": 319051,
+   "vph": 3563,
+   "x_media": 1.4,
+   "engagement_pct": 0.36
+  },
+  {
+   "id": "WisA3bI1KDY",
+   "url": "https://youtu.be/WisA3bI1KDY",
+   "titulo": "उरुग्वे: समंदर किनारे बसा खूबसूरत सपना! #shorts",
+   "canal": "Map  Master ",
+   "nicho": "Geografía y países",
+   "vistas": 308247,
+   "vph": 2308,
+   "x_media": 2.1,
+   "engagement_pct": 0.0
+  }
+ ],
+ "palabras_titulos": [
+  [
+   "russia",
+   4
+  ],
+  [
+   "curiosidades",
+   3
+  ],
+  [
+   "countries",
+   3
+  ],
+  [
+   "india",
+   3
+  ],
+  [
+   "pakistan",
+   3
+  ],
+  [
+   "inside",
+   3
+  ],
+  [
+   "true",
+   3
+  ],
+  [
+   "size",
+   3
+  ],
+  [
+   "china",
+   3
+  ],
+  [
+   "récord",
+   2
+  ],
+  [
+   "mundial",
+   2
+  ],
+  [
+   "pudo",
+   2
+  ],
+  [
+   "algo",
+   2
+  ],
+  [
+   "facts",
+   2
+  ],
+  [
+   "what",
+   2
+  ],
+  [
+   "cada",
+   2
+  ],
+  [
+   "país",
+   2
+  ],
+  [
+   "asia",
+   2
+  ],
+  [
+   "america",
+   2
+  ],
+  [
+   "receta",
+   2
+  ]
+ ],
+ "propios": [
+  {
+   "id": "v_Y90qK3ZEw",
+   "titulo": "Los 5 pájaros más PELIGROSOS del mundo 🦅⚠️",
+   "vistas": 1963,
+   "retencion_pct": 73,
+   "duracion_media_s": 43,
+   "likes": 30,
+   "subs": 6
+  },
+  {
+   "id": "VcImeg0MSWk",
+   "titulo": "Los 5 animales más RAROS de las profundidades 🌊",
+   "vistas": 1490,
+   "retencion_pct": 46,
+   "duracion_media_s": 28,
+   "likes": 17,
+   "subs": 1
+  },
+  {
+   "id": "T-M2nYcOivo",
+   "titulo": "Si un hipopótamo BOSTEZA, aléjate 🦛",
+   "vistas": 1350,
+   "retencion_pct": 36,
+   "duracion_media_s": 16,
+   "likes": 16,
+   "subs": 2
+  },
+  {
+   "id": "e6hgMqHQDVU",
+   "titulo": "Cargar el celular por la noche NO lo estropea… pero esto sí 🔋",
+   "vistas": 1328,
+   "retencion_pct": 54,
+   "duracion_media_s": 27,
+   "likes": 30,
+   "subs": 2
+  },
+  {
+   "id": "ONgMjPVaxM4",
+   "titulo": "¿Qué pasa DE VERDAD si no pones el modo avión? ✈️📱",
+   "vistas": 1284,
+   "retencion_pct": 57,
+   "duracion_media_s": 30,
+   "likes": 30,
+   "subs": 2
+  },
+  {
+   "id": "OVA-CsAfWks",
+   "titulo": "GTA VI ganó en UN DÍA más que Avengers en toda su vida 🎮💰",
+   "vistas": 808,
+   "retencion_pct": 36,
+   "duracion_media_s": 27,
+   "likes": 6,
+   "subs": 1
+  },
+  {
+   "id": "FPUBJrP_uQc",
+   "titulo": "El animal más PELIGROSO de cada país de Latinoamérica (el n.º 1 vive en tu casa)",
+   "vistas": 142,
+   "retencion_pct": 43,
+   "duracion_media_s": 162,
+   "likes": 1,
+   "subs": 0
+  },
+  {
+   "id": "eRcUmt4nuGI",
+   "titulo": "Pesaba 27 TONELADAS y hoy cabe en tu bolsillo: la historia del ordenador",
+   "vistas": 111,
+   "retencion_pct": 42,
+   "duracion_media_s": 164,
+   "likes": 3,
+   "subs": 1
+  },
+  {
+   "id": "FYQJfetYe5s",
+   "titulo": "El ornitorrinco parece un peluche… y tiene VENENO 🦆☠️ #animales #animalesvenenosos #datoscuriosos",
+   "vistas": 19,
+   "retencion_pct": 72,
+   "duracion_media_s": 20,
+   "likes": 0,
+   "subs": 0
+  },
+  {
+   "id": "NM7SarAGnJ4",
+   "titulo": "El primer BUG fue un insecto de verdad 🦋💻",
+   "vistas": 15,
+   "retencion_pct": 53,
+   "duracion_media_s": 26,
+   "likes": 0,
+   "subs": 0
+  },
+  {
+   "id": "9eRFEF-NZVg",
+   "titulo": "¿Qué pasa si te pica un PEZ ARAÑA en la playa? 🏖️ #animales #animalesvenenosos #datoscuriosos",
+   "vistas": 10,
+   "retencion_pct": 63,
+   "duracion_media_s": 17,
+   "likes": 0,
+   "subs": 0
+  },
+  {
+   "id": "7dvnLWACAtQ",
+   "titulo": "¡NO le des pan a los patos! Esto es lo que les hace 🦆",
+   "vistas": 7,
+   "retencion_pct": 59,
+   "duracion_media_s": 16,
+   "likes": 0,
+   "subs": 0
+  },
+  {
+   "id": "TnqWK2V_HHc",
+   "titulo": "«La nube» NO está en el cielo ☁️",
+   "vistas": 6,
+   "retencion_pct": 10,
+   "duracion_media_s": 4,
+   "likes": 0,
+   "subs": 0
+  },
+  {
+   "id": "mVn3DG78onU",
+   "titulo": "Qué pasa DENTRO de una IA cuando le preguntas algo",
+   "vistas": 6,
+   "retencion_pct": 26,
+   "duracion_media_s": 104,
+   "likes": 1,
+   "subs": 0
+  },
+  {
+   "id": "7Yvm0cL0RmA",
+   "titulo": "Cuando BORRAS una foto… no se borra 🗑️📱",
+   "vistas": 5,
+   "retencion_pct": 38,
+   "duracion_media_s": 18,
+   "likes": 0,
+   "subs": 0
+  }
+ ]
+}
