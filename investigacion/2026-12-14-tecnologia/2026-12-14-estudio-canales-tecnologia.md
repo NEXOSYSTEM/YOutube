@@ -125,8 +125,17 @@ Semana entera de tecnología (como la del 23-29 nov), pero con los formatos que 
 
 Riesgo a tener en cuenta: la semana entera de tecnología (23-29 nov) dio menos alcance que animales (937 frente a 1.308 visualizaciones de media). Para compensar, 3 de los 7 temas son de alcance alto (router, batería y mitos) y la lista de mitos va el martes, para enganchar pronto.
 
+## 7. Anexo (15-dic): las 7 búsquedas de largos que faltaban
+
+Lanzadas el 15-dic en el Mac (`tecnologia.py --desde-busqueda 17 --salida tecnologia-largos.json`, solo lectura): IA explicada, historia de internet, historia de los videojuegos, mitos de la tecnología, el hackeo más grande, inventos que cambiaron el mundo y secretos de tu celular. Resultado en `tecnologia-largos.json` (en el Mac): **219 largos** de búsqueda y 469 vídeos recientes de 18 canales.
+
+- **Mediana de los largos: 1.116 visualizaciones y 1,9 % de engagement.** Muy por debajo de los Shorts: en largos de tecnología la mayoría no despega; los que lo hacen son de búsqueda o de canales con comunidad.
+- **Los que más rinden respecto a su tamaño son canales de menos de 5.000 suscriptores** (índice de puntos por encima de sus suscriptores): SIRPANINI (4.210 · 206), Tadeux Chrix (2.210 · 194), Nik Solo (4.560 · 163), GadgetoVerso (1.860 · 80), La cueva de Nixxor100 (8.980 · 60), r3ncho (4.870 · 41). Canales medianos como Hackmind (12.500), El Setup VG (52.500) o El Informe K (173.000) rinden en línea con su tamaño.
+- **Qué cambia para nosotros:** nada de lo propuesto. Confirma que un canal pequeño puede sacar un largo de tecnología muy por encima de sus suscriptores, y que la apuesta es un largo por semana bien enlazado desde los Shorts, más un largo de búsqueda (el de cables) que dure meses.
+- Pendiente: revisar a mano los títulos y duraciones de esos 6 canales pequeños en `tecnologia-largos.json` (no se ha podido traer el archivo del Mac a la nube).
+
 ## 6. Siguientes pasos
 
 1. Luis elige los temas (o cambia alguno) y el largo.
 2. Se escriben los guiones (formato D, 60-90 s, gancho visual al segundo 4) para que los apruebe antes de producir.
-3. Opcional: mañana relanzar las 7 búsquedas de largos que faltan cuando se reinicie la cuota.
+3. ✓ Hecho el 15-dic: las 7 búsquedas de largos (ver anexo).
