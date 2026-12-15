@@ -1,4 +1,4 @@
-# Short · Sáb 20-dic 17:00 · Historia · La flor de NAVIDAD es mexicana… y se llama como un político 🌺
+# Short · Dom 20-dic 16:00 · Historia · La flor de NAVIDAD es mexicana… y se llama como un político 🌺
 
 *Nuevo. Patrón de «5 lugares con nombre POR UN ERROR» (mejor arranque del canal) + Navidad + México (país n.º 2 del público). Pregunta final que invita a comentar cómo se llama en cada país (cada país la llama distinto: nochebuena, flor de Pascua, pascuero, estrella federal…). Lleva al largo de lo más extremo de cada país de Latinoamérica.*
 
@@ -8,7 +8,7 @@
 | **Duración** | ≈60 s · vertical 9:16 |
 | **Estilo** | Vídeo real de la planta (abunda en Pixabay) · `archive-lighttable` + `vintage-collage` (retrato de Joel Poinsett, dominio público; códices) · `engraving` (los mexicas cultivándola, en vez de IA) · `telestrator` (brácteas frente a la flor de verdad) · `map-explainer` (Taxco → Carolina del Sur) · subtítulos karaoke |
 | **Miniatura** | Nochebuena roja enorme y el retrato de Poinsett pequeño al lado. Texto: **¿NOMBRE ROBADO?** |
-| **Descripción (1.ª línea)** | ¿Cómo la llamáis en tu país? 👇 |
+| **Descripción (1.ª línea)** | ¿Cómo la llamáis en tu país? Comenta el nombre y tu país 👇 |
 | **Lleva a** | `2026-12-17-largo-extremo-cada-pais-latam` |
 
 **NARRACIÓN (≈190 palabras)**

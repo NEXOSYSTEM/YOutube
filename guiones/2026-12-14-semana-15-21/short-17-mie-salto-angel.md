@@ -1,4 +1,4 @@
-# Short · Mié 17-dic 19:00 · Geografía · La cascada MÁS ALTA del mundo tiene nombre de piloto ✈️
+# Short · Jue 17-dic 19:00 · Geografía · La cascada MÁS ALTA del mundo tiene nombre de piloto ✈️
 
 *Nuevo. Mismo patrón que «5 lugares con nombre POR UN ERROR» (1.758 visualizaciones en un día, el mejor arranque del canal): lugar de Latinoamérica + la historia de su nombre. Sale el mismo día que el largo y lo anuncia (es el n.º 5 del largo).*
 

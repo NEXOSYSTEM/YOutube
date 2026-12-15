@@ -1,4 +1,4 @@
-# Short · Jue 18-dic 19:00 · Animales · 5 animales PELIGROSOS que puedes pisar en la playa 🏖️⚠️
+# Short · Vie 18-dic 19:00 · Animales · 5 animales PELIGROSOS que puedes pisar en la playa 🏖️⚠️
 
 *Nuevo. Copia la estructura del mejor vídeo del canal (5 pájaros: 73 % visto, 6 suscriptores): top 5 de peligro con «el n.º 1…» en la primera frase y el #5 antes del segundo 4. Encaja con el verano del hemisferio sur (el 70 % del público es de Latinoamérica). Lleva al largo del animal más peligroso de cada país de Latinoamérica.*
 

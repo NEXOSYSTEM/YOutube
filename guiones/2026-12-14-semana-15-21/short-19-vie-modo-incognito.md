@@ -1,4 +1,4 @@
-# Short · Vie 19-dic 19:00 · Tecnología · El modo incógnito NO te esconde (y Google tuvo que admitirlo) 🕵️
+# Short · Sáb 19-dic 17:00 · Tecnología · El modo incógnito NO te esconde (y Google tuvo que admitirlo) 🕵️
 
 *Nuevo. Algo que el espectador usa + sorpresa con cifra (5.000 millones). Formato D, como modo avión (57 % visto, 2,3 % de likes). Lleva al largo «Cómo sabe tu MÓVIL dónde estás».*
 

@@ -17,14 +17,16 @@
 
 | Día | Hora | Pieza | Pilar | Título | Lleva a | Archivo |
 |---|---|---|---|---|---|---|
-| Lun 15 | 19:00 | Short ≈60 s | Animales | Los renos de Papá Noel son… CHICAS 🦌🎄 | Largo animal peligroso Latam | [short-15-lun-renos-chicas.md](short-15-lun-renos-chicas.md) |
-| Mar 16 | 19:00 | Short ≈55 s | Tecnología | NO metas el celular mojado en ARROZ (lo dice Apple) 🍚📱 | Largo GPS | [short-16-mar-celular-arroz.md](short-16-mar-celular-arroz.md) |
-| Mié 17 | 19:00 | Short ≈60 s | Geografía | La cascada MÁS ALTA del mundo tiene nombre de piloto ✈️ | **Largo nuevo** | [short-17-mie-salto-angel.md](short-17-mie-salto-angel.md) |
-| Mié 17 | 19:00 | **Largo** ≈6,5 min | Geografía | Lo más EXTREMO de cada país de Latinoamérica (el n.º 1 parece Marte) | — | [largo-17-mie-extremo-cada-pais-latam.md](largo-17-mie-extremo-cada-pais-latam.md) |
-| Jue 18 | 19:00 | Short ≈62 s | Animales | 5 animales PELIGROSOS que puedes pisar en la playa 🏖️⚠️ | Largo animal peligroso Latam | [short-18-jue-playa-peligrosos.md](short-18-jue-playa-peligrosos.md) |
-| Vie 19 | 19:00 | Short ≈58 s | Tecnología | El modo incógnito NO te esconde (y Google tuvo que admitirlo) 🕵️ | Largo GPS | [short-19-vie-modo-incognito.md](short-19-vie-modo-incognito.md) |
-| Sáb 20 | 17:00 | Short ≈60 s | Historia | La flor de NAVIDAD es mexicana… y se llama como un político 🌺 | **Largo nuevo** | [short-20-sab-flor-nochebuena.md](short-20-sab-flor-nochebuena.md) |
-| Dom 21 | 16:00 | Short ≈55 s | Animales | Tu perro casi no ve esta pelota ROJA 🐶🔴 | Largo animal peligroso Latam | [short-21-dom-perro-pelota-roja.md](short-21-dom-perro-pelota-roja.md) |
+| Mar 15 | 19:00 | Short ≈60 s | Animales | Los renos de Papá Noel son… CHICAS 🦌🎄 | Largo animal peligroso Latam | [short-15-lun-renos-chicas.md](short-15-lun-renos-chicas.md) |
+| Mié 16 | 19:00 | Short ≈55 s | Tecnología | NO metas el celular mojado en ARROZ (lo dice Apple) 🍚📱 | Largo GPS | [short-16-mar-celular-arroz.md](short-16-mar-celular-arroz.md) |
+| Jue 17 | 19:00 | Short ≈60 s | Geografía | La cascada MÁS ALTA del mundo tiene nombre de piloto ✈️ | **Largo nuevo** | [short-17-mie-salto-angel.md](short-17-mie-salto-angel.md) |
+| Jue 17 | 19:00 | **Largo** ≈6,5 min | Geografía | Lo más EXTREMO de cada país de Latinoamérica (el n.º 1 parece Marte) | — | [largo-17-mie-extremo-cada-pais-latam.md](largo-17-mie-extremo-cada-pais-latam.md) |
+| Vie 18 | 19:00 | Short ≈62 s | Animales | 5 animales PELIGROSOS que puedes pisar en la playa 🏖️⚠️ | Largo animal peligroso Latam | [short-18-jue-playa-peligrosos.md](short-18-jue-playa-peligrosos.md) |
+| Sáb 19 | 17:00 | Short ≈58 s | Tecnología | El modo incógnito NO te esconde (y Google tuvo que admitirlo) 🕵️ | Largo GPS | [short-19-vie-modo-incognito.md](short-19-vie-modo-incognito.md) |
+| Dom 20 | 16:00 | Short ≈60 s | Historia | La flor de NAVIDAD es mexicana… y se llama como un político 🌺 | **Largo nuevo** | [short-20-sab-flor-nochebuena.md](short-20-sab-flor-nochebuena.md) |
+| Lun 21 | 19:00 | Short ≈55 s | Animales | Tu perro casi no ve esta pelota ROJA 🐶🔴 | Largo animal peligroso Latam | [short-21-dom-perro-pelota-roja.md](short-21-dom-perro-pelota-roja.md) |
+
+*Corrección 14-dic, noche: la tabla tenía los días de la semana corridos uno (el 15 de diciembre de 2026 es martes). Las fechas no cambian; la hora sale del día real: sábado 19 a las 17:00, domingo 20 a las 16:00 y lunes 21 a las 19:00. El Short extra de los regalos es el martes 22 a las 19:00.*
 
 **Rotación:** animales, tecnología, geografía, animales, tecnología, historia, animales. Nunca el mismo pilar dos días seguidos.
 **Estilos (regla 19):** tecnología en formato D (isométrico en negro); animales en vídeo real con el animal entero y complementos ≤20 %; geografía con `GloboLatam`; historia con mesa de luz, collage y grabado. Plantillas ya hechas en `montaje/src/s07.jsx` (globo, isométrico, lámina a lápiz, karaoke). Nuevas: filtro «vista UV» (renos) y filtro «visión de perro» (dicromático), las dos con código.

@@ -1,4 +1,4 @@
-# Short · Dom 21-dic 16:00 · Animales · Tu perro casi no ve esta pelota ROJA 🐶🔴
+# Short · Lun 21-dic 19:00 · Animales · Tu perro casi no ve esta pelota ROJA 🐶🔴
 
 *Nuevo. Mito o verdad sobre un animal que el espectador tiene en casa (competencia: animales comunes y su cuerpo). Objeto cotidiano + sorpresa en el título (regla 18). Lleva al largo del animal más peligroso de cada país de Latinoamérica.*
 
@@ -8,7 +8,7 @@
 | **Duración** | ≈55 s · vertical 9:16 |
 | **Estilo** | Vídeo real de perros ENTEROS (base) · pantalla partida «tú / tu perro» con filtro de visión dicromática hecho con código · lámina `colored-pencil` del ojo (3 conos frente a 2) · subtítulos karaoke |
 | **Miniatura** | Perro entero buscando en el césped; mitad izquierda con la pelota roja viva, mitad derecha en «visión de perro» (marrón). Texto: **¿DÓNDE ESTÁ?** |
-| **Descripción (1.ª línea)** | ¿De qué color es el juguete de tu perro? 👇 |
+| **Descripción (1.ª línea)** | ¿De qué color es el juguete de tu perro? Comenta el color 👇 |
 | **Lleva a** | `2026-12-09-largo-animal-peligroso-latam` |
 
 **NARRACIÓN (≈175 palabras)**

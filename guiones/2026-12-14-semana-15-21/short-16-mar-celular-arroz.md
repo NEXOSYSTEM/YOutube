@@ -1,4 +1,4 @@
-# Short · Mar 16-dic 19:00 · Tecnología · NO metas el celular mojado en ARROZ (lo dice Apple) 🍚📱
+# Short · Mié 16-dic 19:00 · Tecnología · NO metas el celular mojado en ARROZ (lo dice Apple) 🍚📱
 
 *Nuevo. Mito del móvil: el patrón de tecnología que más crece en la competencia (cargar de noche ×164, «no es el cable» ×173, arroz 776.000). Nuestro ángulo: lo dice el propio fabricante y qué hacer en su lugar. Lleva al largo «Cómo sabe tu MÓVIL dónde estás».*
 

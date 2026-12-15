@@ -1,4 +1,4 @@
-# Short · Lun 15-dic 19:00 · Animales · Los renos de Papá Noel son… CHICAS 🦌🎄
+# Short · Mar 15-dic 19:00 · Animales · Los renos de Papá Noel son… CHICAS 🦌🎄
 
 *Nuevo. Sale del informe del 14-dic: animales comunes con un dato del cuerpo (competencia: gallinas que comen piedras, 6,5 M) + temporada de Navidad. Estructura de cuenta atrás de 3 datos, como el top de pájaros (73 % visto). Lleva al largo del animal más peligroso de cada país de Latinoamérica.*
 
