@@ -1,0 +1,96 @@
+{
+ "fecha": "2026-12-14",
+ "lote": "semana-15-21",
+ "nota": "Semana 15-21 dic + Short extra del 22-dic. Aprobada por Luis el 14-dic (20:07 y 20:09 UTC).",
+ "piezas": {
+  "short-15-renos": {
+   "composicion": "S15ShortRenos",
+   "nombre": "Short 15/12 · Animales · renos chicas",
+   "carpeta": "2026-12-15-short-renos-chicas",
+   "archivo": "short-renos-chicas",
+   "miniatura": "miniatura.jpg",
+   "tema": "Animales",
+   "publica": "2026-12-15 19:00",
+   "largo": "2026-12-09-largo-animal-peligroso-latam"
+  },
+  "short-16-arroz": {
+   "composicion": "S15ShortArroz",
+   "nombre": "Short 16/12 · Tecnología · celular en arroz",
+   "carpeta": "2026-12-16-short-celular-arroz",
+   "archivo": "short-celular-arroz",
+   "miniatura": "miniatura.jpg",
+   "tema": "Tecnología",
+   "publica": "2026-12-16 19:00",
+   "largo": "2026-11-27-largo-gps"
+  },
+  "short-17-angel": {
+   "composicion": "S15ShortAngel",
+   "nombre": "Short 17/12 · Geografía · Salto Ángel",
+   "carpeta": "2026-12-17-short-salto-angel",
+   "archivo": "short-salto-angel",
+   "miniatura": "miniatura.jpg",
+   "tema": "Geografía",
+   "publica": "2026-12-17 19:00",
+   "largo": "2026-12-17-largo-extremo-cada-pais-latam"
+  },
+  "largo-17-extremo": {
+   "composicion": "S15Largo",
+   "nombre": "Largo 17/12 · Geografía · lo más extremo de cada país",
+   "carpeta": "2026-12-17-largo-extremo-cada-pais-latam",
+   "archivo": "largo-extremo-cada-pais-latam",
+   "miniatura": "miniatura.jpg",
+   "tema": "Geografía",
+   "publica": "2026-12-17 19:00"
+  },
+  "short-18-playa": {
+   "composicion": "S15ShortPlaya",
+   "nombre": "Short 18/12 · Animales · 5 peligrosos de la playa",
+   "carpeta": "2026-12-18-short-playa-peligrosos",
+   "archivo": "short-playa-peligrosos",
+   "miniatura": "miniatura.jpg",
+   "tema": "Animales",
+   "publica": "2026-12-18 19:00",
+   "largo": "2026-12-09-largo-animal-peligroso-latam"
+  },
+  "short-19-incognito": {
+   "composicion": "S15ShortIncognito",
+   "nombre": "Short 19/12 · Tecnología · modo incógnito",
+   "carpeta": "2026-12-19-short-modo-incognito",
+   "archivo": "short-modo-incognito",
+   "miniatura": "miniatura.jpg",
+   "tema": "Tecnología",
+   "publica": "2026-12-19 17:00",
+   "largo": "2026-11-27-largo-gps"
+  },
+  "short-20-nochebuena": {
+   "composicion": "S15ShortNochebuena",
+   "nombre": "Short 20/12 · Historia · flor de Nochebuena",
+   "carpeta": "2026-12-20-short-flor-nochebuena",
+   "archivo": "short-flor-nochebuena",
+   "miniatura": "miniatura.jpg",
+   "tema": "Historia",
+   "publica": "2026-12-20 16:00",
+   "largo": "2026-12-17-largo-extremo-cada-pais-latam"
+  },
+  "short-21-perro": {
+   "composicion": "S15ShortPerro",
+   "nombre": "Short 21/12 · Animales · pelota roja del perro",
+   "carpeta": "2026-12-21-short-perro-pelota-roja",
+   "archivo": "short-perro-pelota-roja",
+   "miniatura": "miniatura.jpg",
+   "tema": "Animales",
+   "publica": "2026-12-21 19:00",
+   "largo": "2026-12-09-largo-animal-peligroso-latam"
+  },
+  "short-22-regalos": {
+   "composicion": "S15ShortRegalos",
+   "nombre": "Short 22/12 · EXTRA · regalos en cada país",
+   "carpeta": "2026-12-22-short-regalos-cada-pais",
+   "archivo": "short-regalos-cada-pais",
+   "miniatura": "miniatura.jpg",
+   "tema": "Geografía",
+   "publica": "2026-12-22 19:00",
+   "largo": "2026-12-17-largo-extremo-cada-pais-latam"
+  }
+ }
+}
