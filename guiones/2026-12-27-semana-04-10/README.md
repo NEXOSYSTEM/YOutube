@@ -4,8 +4,9 @@
 
 | Día | Hora | Pieza | Tema | Palabras | Guion |
 |---|---|---|---|---|---|
-| Lun 4 | 19:00 | Por qué tu perro da VUELTAS antes de tumbarse | Animales | 214 | [short-04](short-04-lun-perro-vueltas.md) |
-| Mar 5 | 19:00 | Si cavas un POZO en tu país, ¿dónde sales? | Mapas | 213 | [short-05](short-05-mar-pozo-otro-lado.md) |
+| **Dom 3** | **16:00** | Por qué tu perro da VUELTAS antes de tumbarse | Animales | 214 | [short-04](short-04-lun-perro-vueltas.md) |
+| **Lun 4** | 19:00 | Si cavas un POZO en tu país, ¿dónde sales? | Mapas | 213 | [short-05](short-05-mar-pozo-otro-lado.md) |
+| Mar 5 | 19:00 | Lo que esconde la JOROBA del camello (**pendiente del OK de Luis**) | Animales / Reyes | 217 | [short-05b](short-05-mar-camellos-reyes.md) |
 | Mié 6 | 19:00 | La casilla «No soy un ROBOT» te está mirando | Tecnología | 214 | [short-06](short-06-mie-no-soy-un-robot.md) |
 | Mié 6 | 21:00 | **Largo:** los 7 hackeos más increíbles de la historia | Tecnología / historia | 1.253 | [largo-06](largo-06-mie-7-hackeos.md) |
 | Jue 7 | 19:00 | Por qué casi NADIE se come al capibara | Animales | 217 | [short-07](short-07-jue-capibara.md) |
@@ -13,15 +14,17 @@
 | Sáb 9 | 17:00 | ¿Qué pasa si te muerde un VAMPIRO de verdad? | Animales | 214 | [short-09](short-09-sab-murcielago-vampiro.md) |
 | Dom 10 | 16:00 | La leyenda más TEMIDA de cada país de Latinoamérica | Países / leyendas | 215 | [short-10](short-10-dom-leyendas-cada-pais.md) |
 
+*Cambio del 27-dic: Luis quiere publicar también el domingo 27 y se adelanta QWERTY. El perro cubre el domingo 3, el pozo pasa al lunes 4 y el martes 5 lleva un guion nuevo.*
+
 ## Qué hace la competencia ahora y qué mejoramos
 
 Datos del estudio diario del Mac del 14 al 24 de diciembre (761 vídeos distintos) y del estudio de nichos del 14-dic. El estudio no tiene datos nuevos desde el 24.
 
 | Lo que les funciona | Prueba | Dónde lo usamos | Qué hacemos mejor |
 |---|---|---|---|
-| Mapas de países en canales pequeños | «¿Cuántos países caben en México?»: 3,9 M con 5.460 suscriptores | Pozo (mar) | Ellos duran 30 s y sacan un 0,4 % de «me gusta» y comentarios. El nuestro pasa de 60 s, nombra más de una docena de países y guarda una sorpresa |
+| Mapas de países en canales pequeños | «¿Cuántos países caben en México?»: 3,9 M con 5.460 suscriptores | Pozo (lun) | Ellos duran 30 s y sacan un 0,4 % de «me gusta» y comentarios. El nuestro pasa de 60 s, nombra más de una docena de países y guarda una sorpresa |
 | «… de cada país» | Leyendas de Mapsbray: 1,6 M. En nuestro canal, «Regalos» dio 5 suscriptores | Leyendas (dom) | Misterio abierto en la primera frase y resuelto en la última |
-| Animal conocido + «¿por qué…?» | Capibara: 416.000 con 1.260 suscriptores; barriga blanca: 315.000 con 270 | Perro (lun), capibara (jue) | Un experimento real, y quién sí caza al capibara |
+| Animal conocido + «¿por qué…?» | Capibara: 416.000 con 1.260 suscriptores; barriga blanca: 315.000 con 270 | Perro (dom 3), capibara (jue) | Un experimento real, y quién sí caza al capibara |
 | «¿Qué pasa si…?» | Mediana de 1,6 M en el estudio del 14-dic | Vampiro (sáb) | Animal de Latinoamérica y un final que casi nadie cuenta |
 | Objeto que usas, por dentro | Cajero: 3,1 M con 12.800 suscriptores; «No soy un robot»: 303.000 | Robot (mié), cajero (vie) | Lo que pasa contigo y con tu dinero, no cómo se fabrica |
 
