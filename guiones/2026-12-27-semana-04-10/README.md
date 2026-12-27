@@ -6,7 +6,7 @@
 |---|---|---|---|---|---|
 | **Dom 3** | **16:00** | Por qué tu perro da VUELTAS antes de tumbarse | Animales | 214 | [short-04](short-04-lun-perro-vueltas.md) |
 | **Lun 4** | 19:00 | Si cavas un POZO en tu país, ¿dónde sales? | Mapas | 213 | [short-05](short-05-mar-pozo-otro-lado.md) |
-| Mar 5 | 19:00 | Lo que esconde la JOROBA del camello (**pendiente del OK de Luis**) | Animales / Reyes | 217 | [short-05b](short-05-mar-camellos-reyes.md) |
+| Mar 5 | 19:00 | Lo que esconde la JOROBA del camello | Animales / Reyes | 217 | [short-05b](short-05-mar-camellos-reyes.md) |
 | Mié 6 | 19:00 | La casilla «No soy un ROBOT» te está mirando | Tecnología | 214 | [short-06](short-06-mie-no-soy-un-robot.md) |
 | Mié 6 | 21:00 | **Largo:** los 7 hackeos más increíbles de la historia | Tecnología / historia | 1.253 | [largo-06](largo-06-mie-7-hackeos.md) |
 | Jue 7 | 19:00 | Por qué casi NADIE se come al capibara | Animales | 217 | [short-07](short-07-jue-capibara.md) |

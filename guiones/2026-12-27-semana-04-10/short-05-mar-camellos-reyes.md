@@ -1,6 +1,6 @@
 # Short · Mar 5-ene 19:00 · Animales · Lo que esconde la JOROBA del camello 🐪❄️ (noche de Reyes)
 
-*Nuevo (27-dic). PENDIENTE DEL OK DE LUIS. Cubre el martes 5, que queda libre porque el Short del perro se adelanta al domingo 3 y el del pozo al lunes 4. Sale en la noche de Reyes: tema de temporada, animal que todos conocen y un mito que se desmonta (la fórmula de los renos, 1.706 visualizaciones y 4 suscriptores).*
+*Nuevo (27-dic). APROBADO por Luis el 27-dic (02:58). Cubre el martes 5, que queda libre porque el Short del perro se adelanta al domingo 3 y el del pozo al lunes 4. Sale en la noche de Reyes: tema de temporada, animal que todos conocen y un mito que se desmonta (la fórmula de los renos, 1.706 visualizaciones y 4 suscriptores).*
 
 | Campo | Valor |
 |---|---|
