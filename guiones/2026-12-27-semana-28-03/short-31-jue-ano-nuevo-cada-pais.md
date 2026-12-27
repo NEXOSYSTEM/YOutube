@@ -1,6 +1,6 @@
 # Short · Jue 31-dic 19:00 · Geografía / tradiciones · Así se recibe el AÑO NUEVO en cada país de Latinoamérica 🎆🌎
 
-*Escrito el 27-dic. **PENDIENTE DEL OK DE LUIS.** Repite la fórmula de «Regalos en cada país», el Short que más suscriptores dio la semana del 21 (5 con 1.139 visualizaciones).*
+*Escrito el 27-dic. **APROBADO por Luis el 27-dic (02:15).** Repite la fórmula de «Regalos en cada país», el Short que más suscriptores dio la semana del 21 (5 con 1.139 visualizaciones).*
 
 | Campo | Valor |
 |---|---|
