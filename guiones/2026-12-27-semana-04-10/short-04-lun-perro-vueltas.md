@@ -1,6 +1,6 @@
 # Short · Lun 4-ene 19:00 · Animales · Por qué tu perro da VUELTAS antes de tumbarse 🐶🌀
 
-*Nuevo. PENDIENTE DEL OK DE LUIS. Competencia: el animal que tienes en casa + «¿por qué…?» sigue colando a canales diminutos («por qué casi todos los animales tienen la barriga blanca», 315.000 visualizaciones con 270 suscriptores). Mejora: respondemos con un experimento real y cerramos invitando a volver mañana, porque el Short de la pelota tuvo 1.820 visualizaciones y solo 1 suscriptor.*
+*Nuevo. APROBADO por Luis el 27-dic (02:30). Competencia: el animal que tienes en casa + «¿por qué…?» sigue colando a canales diminutos («por qué casi todos los animales tienen la barriga blanca», 315.000 visualizaciones con 270 suscriptores). Mejora: respondemos con un experimento real y cerramos invitando a volver mañana, porque el Short de la pelota tuvo 1.820 visualizaciones y solo 1 suscriptor.*
 
 | Campo | Valor |
 |---|---|

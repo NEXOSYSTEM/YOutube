@@ -1,6 +1,6 @@
 # Short · Vie 8-ene 19:00 · Tecnología · Qué hace el CAJERO antes de darte tu dinero 🏧👀
 
-*Nuevo. PENDIENTE DEL OK DE LUIS. Competencia: «Cómo se hace un cajero automático» sumó 3,1 millones en un canal de 12.800 suscriptores. Mejora: no contamos cómo se fabrica, sino lo que pasa con TU dinero en esos segundos, y cerramos con la historia del PIN.*
+*Nuevo. APROBADO por Luis el 27-dic (02:30). Competencia: «Cómo se hace un cajero automático» sumó 3,1 millones en un canal de 12.800 suscriptores. Mejora: no contamos cómo se fabrica, sino lo que pasa con TU dinero en esos segundos, y cerramos con la historia del PIN.*
 
 | Campo | Valor |
 |---|---|

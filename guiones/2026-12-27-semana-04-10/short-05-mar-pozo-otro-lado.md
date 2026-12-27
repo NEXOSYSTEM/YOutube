@@ -1,6 +1,6 @@
 # Short · Mar 5-ene 19:00 · Geografía · Si cavas un POZO en tu país, ¿dónde sales? 🕳️🌎
 
-*Nuevo. PENDIENTE DEL OK DE LUIS. Competencia: los mapas son lo que más dispara ahora a canales pequeños («¿Cuántos países caben en México?», 3,9 millones con 5.460 suscriptores). El tema del pozo ya funcionó en otro canal (1,6 millones). Mejora: esos vídeos duran 30 s y casi nadie da «me gusta» (0,4 %); el nuestro nombra muchos países, esconde una sorpresa final y pregunta por el tuyo.*
+*Nuevo. APROBADO por Luis el 27-dic (02:30). Competencia: los mapas son lo que más dispara ahora a canales pequeños («¿Cuántos países caben en México?», 3,9 millones con 5.460 suscriptores). El tema del pozo ya funcionó en otro canal (1,6 millones). Mejora: esos vídeos duran 30 s y casi nadie da «me gusta» (0,4 %); el nuestro nombra muchos países, esconde una sorpresa final y pregunta por el tuyo.*
 
 | Campo | Valor |
 |---|---|

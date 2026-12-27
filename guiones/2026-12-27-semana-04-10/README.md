@@ -1,6 +1,6 @@
 # Semana del 4 al 10 de enero de 2027 · 7 Shorts + 1 largo
 
-*Escrito el 27-dic-2026. **PENDIENTE DEL OK DE LUIS.** Con su sí, cada pieza se produce, pasa la revisión y queda programada a su hora. Horas de España.*
+*Escrito el 27-dic-2026. **APROBADOS por Luis el 27-dic (02:30: «perfecto tambien producxe esa tanda»).** Cada pieza se produce, pasa la revisión y queda programada a su hora. Horas de España.*
 
 | Día | Hora | Pieza | Tema | Palabras | Guion |
 |---|---|---|---|---|---|

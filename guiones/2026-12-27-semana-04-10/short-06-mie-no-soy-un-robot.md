@@ -1,6 +1,6 @@
 # Short · Mié 6-ene 19:00 · Tecnología · La casilla «No soy un ROBOT» te está mirando 🤖👀
 
-*Nuevo. PENDIENTE DEL OK DE LUIS. Competencia: CdeCiencia lo hizo en 34 s (303.000 visualizaciones) y se quedó en el clic. Mejora: contamos lo que nadie recuerda, que trabajaste gratis digitalizando libros, y el giro final. Lleva al largo de hackeos, que sale dos horas después.*
+*Nuevo. APROBADO por Luis el 27-dic (02:30). Competencia: CdeCiencia lo hizo en 34 s (303.000 visualizaciones) y se quedó en el clic. Mejora: contamos lo que nadie recuerda, que trabajaste gratis digitalizando libros, y el giro final. Lleva al largo de hackeos, que sale dos horas después.*
 
 | Campo | Valor |
 |---|---|

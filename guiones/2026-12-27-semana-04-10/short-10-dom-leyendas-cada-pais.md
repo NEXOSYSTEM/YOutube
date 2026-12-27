@@ -1,6 +1,6 @@
 # Short · Dom 10-ene 16:00 · Geografía / leyendas · La leyenda más TEMIDA de cada país de Latinoamérica 👻🌎
 
-*Nuevo. PENDIENTE DEL OK DE LUIS. Repite «en cada país», la fórmula que más suscriptores nos dio («Regalos», 5 con 1.139 visualizaciones). Competencia: el mismo tema sumó 1,6 millones en Mapsbray, y mitología tiene de los mejores «me gusta» del estudio diario (3,75 %). Mejora: abrimos con la regla del silbido y no la resolvemos hasta el final.*
+*Nuevo. APROBADO por Luis el 27-dic (02:30). Repite «en cada país», la fórmula que más suscriptores nos dio («Regalos», 5 con 1.139 visualizaciones). Competencia: el mismo tema sumó 1,6 millones en Mapsbray, y mitología tiene de los mejores «me gusta» del estudio diario (3,75 %). Mejora: abrimos con la regla del silbido y no la resolvemos hasta el final.*
 
 | Campo | Valor |
 |---|---|

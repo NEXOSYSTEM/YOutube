@@ -1,6 +1,6 @@
 # Short · Jue 7-ene 19:00 · Animales · Por qué casi NADIE se come al capibara 🐊🤝
 
-*Nuevo. PENDIENTE DEL OK DE LUIS. Competencia: «¿Por qué los depredadores no siempre atacan al capibara?» lleva 416.000 visualizaciones con 1.260 suscriptores (330 veces su canal). Mejora: aquel dura 42 s; nosotros desmontamos el mito de que «es amigo de todos» y contamos quién sí lo caza. Además es un animal de Latinoamérica, con un nombre distinto en cada país, y eso hace comentar.*
+*Nuevo. APROBADO por Luis el 27-dic (02:30). Competencia: «¿Por qué los depredadores no siempre atacan al capibara?» lleva 416.000 visualizaciones con 1.260 suscriptores (330 veces su canal). Mejora: aquel dura 42 s; nosotros desmontamos el mito de que «es amigo de todos» y contamos quién sí lo caza. Además es un animal de Latinoamérica, con un nombre distinto en cada país, y eso hace comentar.*
 
 | Campo | Valor |
 |---|---|

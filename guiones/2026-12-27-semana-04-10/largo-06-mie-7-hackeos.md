@@ -1,6 +1,6 @@
 # Largo · Mié 6-ene 21:00 · Tecnología / historia · Los 7 hackeos más increíbles de la historia (uno empezó con un silbato de juguete)
 
-*Escrito el 14-dic-2026 y revisado el 27-dic. PENDIENTE DEL OK DE LUIS. 16:9 · voz ElevenLabs «Thimsen» x1,25. Lo enlazan con «Vídeo relacionado» los Shorts de la casilla «No soy un robot» (mié 6) y del cajero (vie 8). Cambios del 27-dic: el robo al banco de Bangladesh fue un jueves por la noche, no un viernes; los ladrones llevaban alrededor de un año dentro; Bangladesh ya ha recuperado una parte; el niño que silbaba nació en Virginia, no en Florida.*
+*Escrito el 14-dic-2026 y revisado el 27-dic. APROBADO por Luis el 27-dic (02:30). 16:9 · voz ElevenLabs «Thimsen» x1,25. Lo enlazan con «Vídeo relacionado» los Shorts de la casilla «No soy un robot» (mié 6) y del cajero (vie 8). Cambios del 27-dic: el robo al banco de Bangladesh fue un jueves por la noche, no un viernes; los ladrones llevaban alrededor de un año dentro; Bangladesh ya ha recuperado una parte; el niño que silbaba nació en Virginia, no en Florida.*
 
 ## Ficha
 

@@ -1,6 +1,6 @@
 # Short · Sáb 9-ene 17:00 · Animales · ¿Qué pasa si te muerde un VAMPIRO de verdad? 🦇🩸
 
-*Nuevo. PENDIENTE DEL OK DE LUIS. Competencia: «¿Qué pasa si…?» es el gancho con la mediana más alta del estudio del 14-dic (1,6 millones). Mejora: el animal vive en casi toda Latinoamérica, sale en pantalla desde el primer segundo y la sorpresa final (reconoce a la gente por su respiración) casi nadie la cuenta.*
+*Nuevo. APROBADO por Luis el 27-dic (02:30). Competencia: «¿Qué pasa si…?» es el gancho con la mediana más alta del estudio del 14-dic (1,6 millones). Mejora: el animal vive en casi toda Latinoamérica, sale en pantalla desde el primer segundo y la sorpresa final (reconoce a la gente por su respiración) casi nadie la cuenta.*
 
 | Campo | Valor |
 |---|---|
