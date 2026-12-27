@@ -69,7 +69,7 @@ Media de los 6 Shorts del 7-13 dic en sus 3 primeros días: 1.551. De los 4 del 
 - **«Regalos» es la excepción:** 659, 357 y 123 en sus tres primeros días. Tiene además dos comentarios de espectadores («En España es el tío nadal»). Preguntar por el país del espectador funciona. Ojo: también ayudaron la fecha y que no saliera otro Short después.
 - **Más vistas no son más suscriptores.** El perro gustó, pero la gente no vio motivo para quedarse. Playa, regalos y arroz convierten entre 6 y 8 veces mejor.
 - **Incógnito no arrancó:** solo el 37 % se quedó a verlo (los demás, 48-54 %). No tiene restricciones. Lo más probable es que fallen el primer plano y el gancho, aunque con 95 visualizaciones no se puede asegurar.
-- **La flor también arrancó flojo** sin causa clara en los datos. El fin de semana anterior, a las mismas horas, los Shorts hicieron 1.549 y 1.810 el primer día, así que no parece la hora.
+- **La flor también arrancó flojo** sin causa clara en los datos. El fin de semana anterior, a las mismas horas, los Shorts hicieron 1.484 y 1.681 el primer día, así que no parece la hora.
 - **El final vuelve a perder algo:** −7 y −11 esta semana (−4 de media del 15 al 18).
 - **Los Shorts siguen cortos: de 40 a 56 s.** La causa es el guion: tenían 156-193 palabras y la voz lee unas 3,5 por segundo. Para 60 s hacen falta **al menos 210**. Los guiones de tecnología ya escritos tienen 203-233.
 - **Los largos no despegan:** 2 visualizaciones entre todos en 4 días. «Lo más extremo de cada país» sigue en 7.
