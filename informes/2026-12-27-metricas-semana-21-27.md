@@ -65,9 +65,9 @@ Media de los 6 Shorts del 7-13 dic en sus 3 primeros días: 1.551. De los 4 del 
 
 ## Qué dicen los datos
 
-- **Casi todos los Shorts viven un día.** Entre el 80 % y el 99 % de sus visualizaciones de los tres primeros días llegan el primero. Un día sin Short nuevo no lo tapa el anterior.
+- **Casi todos los Shorts viven un día.** Entre el 87 % y el 99 % de sus visualizaciones de los tres primeros días llegan el primero (salvo incógnito y flor, con muy pocas, y regalos). Un día sin Short nuevo no lo tapa el anterior.
 - **«Regalos» es la excepción:** 659, 357 y 123 en sus tres primeros días. Tiene además dos comentarios de espectadores («En España es el tío nadal»). Preguntar por el país del espectador funciona. Ojo: también ayudaron la fecha y que no saliera otro Short después.
-- **Más vistas no son más suscriptores.** El perro gustó, pero la gente no vio motivo para quedarse. Playa, regalos y arroz convierten entre 6 y 9 veces mejor.
+- **Más vistas no son más suscriptores.** El perro gustó, pero la gente no vio motivo para quedarse. Playa, regalos y arroz convierten entre 6 y 8 veces mejor.
 - **Incógnito no arrancó:** solo el 37 % se quedó a verlo (los demás, 48-54 %). No tiene restricciones. Lo más probable es que fallen el primer plano y el gancho, aunque con 95 visualizaciones no se puede asegurar.
 - **La flor también arrancó flojo** sin causa clara en los datos. El fin de semana anterior, a las mismas horas, los Shorts hicieron 1.549 y 1.810 el primer día, así que no parece la hora.
 - **El final vuelve a perder algo:** −7 y −11 esta semana (−4 de media del 15 al 18).
