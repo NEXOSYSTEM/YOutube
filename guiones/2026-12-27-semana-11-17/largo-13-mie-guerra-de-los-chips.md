@@ -76,7 +76,7 @@
 
 ## Reenganche
 
-> Hasta aquí, peleas entre empresas. Pero en las dos últimas ya no luchan marcas. Luchan países. Y hay una que obligó a cambiar las leyes hace solo unas semanas.
+> Hasta aquí, peleas entre empresas. Pero en las dos últimas ya no luchan marcas. Luchan países. Y una de ellas llegó hasta el Congreso de Estados Unidos hace solo unas semanas.
 
 ## #2 · El teléfono que no debía existir
 
@@ -91,7 +91,7 @@
 
 ## #1 · Nvidia: contrabando y 331 votos
 
-> Y la batalla número uno. Nvidia, y el chip más deseado del mundo. Sus chips son el motor de la inteligencia artificial, y quien los tiene lleva ventaja. Por eso Estados Unidos limita cuáles se pueden vender a China. ¿Y qué pasa cuando prohíbes algo que todo el mundo quiere? Contrabando. En marzo, la justicia estadounidense acusó a dos personas de desviar a China servidores con chips de Nvidia. En noviembre, el escándalo llegó arriba del todo: su jefe, Jensen Huang, dimitió mientras el consejo investigaba su relación con una exdirectiva de un cliente que está bajo la lupa por esos desvíos. Once días después, estaba de vuelta. En diciembre, Huang reconoció ante el Senado que hay equipos con sus chips que han acabado en China de contrabando, aunque negó que Nvidia incumpliera las normas a sabiendas. Y pasó algo rarísimo en Washington: demócratas y republicanos se pusieron de acuerdo. Trescientos treinta y un votos a favor de una ley para controlar mejor esos chips, y hasta exigir que se pueda comprobar dónde están. ¿En contra? Ni uno. China respondió que tomará medidas firmes. O sea, que esta batalla no ha hecho más que empezar.
+> Y la batalla número uno. Nvidia, y el chip más deseado del mundo. Sus chips son el motor de la inteligencia artificial, y quien los tiene lleva ventaja. Por eso Estados Unidos limita cuáles se pueden vender a China. ¿Y qué pasa cuando prohíbes algo que todo el mundo quiere? Contrabando. En marzo del año pasado, la justicia estadounidense acusó a dos personas de desviar a China servidores con chips de Nvidia. En noviembre, el escándalo llegó arriba del todo: su jefe, Jensen Huang, dimitió mientras el consejo investigaba su relación con una exdirectiva de un cliente que está bajo la lupa por esos desvíos. Once días después, estaba de vuelta. En diciembre, Huang reconoció ante el Senado que hay equipos con sus chips que han acabado en China de contrabando, aunque negó que Nvidia incumpliera las normas a sabiendas. Y pasó algo rarísimo en Washington: demócratas y republicanos se pusieron de acuerdo. Trescientos treinta y un votos a favor de una ley para controlar mejor esos chips, y hasta exigir que se pueda comprobar dónde están. ¿En contra? Ni uno. China respondió que tomará medidas firmes. O sea, que esta batalla no ha hecho más que empezar.
 
 | Qué se ve | Rótulo | Fuente |
 |---|---|---|
@@ -102,7 +102,7 @@
 
 ## Giro final · Los que ganan siempre
 
-> ¿Y quién gana esta guerra? Mira el tablero. Apple dibuja sus chips, pero no los fabrica. Qualcomm, tampoco. Nvidia, tampoco. Las tres hacen cola en la misma puerta: TSMC, una empresa de Taiwán que fabrica según los analistas, alrededor del noventa por ciento de los chips más avanzados del mundo. Los enemigos comparten fábrica. Y esa fábrica, a su vez, depende de una máquina que solo sabe construir una empresa, en los Países Bajos: ASML. Una máquina que hace explotar gotas de estaño cincuenta mil veces por segundo para dibujar con luz caminos que ningún ojo humano puede ver. Por eso la nueva ley de Estados Unidos también le aprieta a ella: quien controla la máquina, controla los chips de todos. Quita una de esas dos piezas y se para todo. Tu celular, tu coche y la inteligencia artificial. Así que, mientras las marcas se pelean por quién tiene el mejor cerebro, los que ganan siempre son los que venden las herramientas. Y ahora te toca a ti. ¿De qué bando eres: Apple, Qualcomm, Samsung, Huawei o Nvidia? Comenta solo uno. Y suscríbete, que esta guerra va a dar para otro capítulo.
+> ¿Y quién gana esta guerra? Mira el tablero. Apple dibuja sus chips, pero no los fabrica. Qualcomm, tampoco. Nvidia, tampoco. Las tres hacen cola en la misma puerta: TSMC, una empresa de Taiwán que fabrica, según los analistas, alrededor del noventa por ciento de los chips más avanzados del mundo. Los enemigos comparten fábrica. Y esa fábrica, a su vez, depende de una máquina que solo sabe construir una empresa, en los Países Bajos: ASML. Una máquina que hace explotar gotas de estaño cincuenta mil veces por segundo para dibujar con luz caminos que ningún ojo humano puede ver. Por eso la ley que aprobó el Congreso de Estados Unidos también le aprieta a ella: quien controla la máquina, controla los chips de todos. Quita una de esas dos piezas y se para todo. Tu celular, tu coche y la inteligencia artificial. Así que, mientras las marcas se pelean por quién tiene el mejor cerebro, los que ganan siempre son los que venden las herramientas. Y ahora te toca a ti. ¿De qué bando eres: Apple, Qualcomm, Samsung, Huawei o Nvidia? Comenta solo uno. Y suscríbete, que esta guerra va a dar para otro capítulo.
 
 | Qué se ve | Rótulo |
 |---|---|

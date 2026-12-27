@@ -5,7 +5,7 @@
 | Campo | Valor |
 |---|---|
 | **Título** | Los FANTASMAS más temidos de Venezuela (el último existió de verdad) 👻🇻🇪 |
-| **Duración** | ≈66 s (249 palabras) · 9:16 |
+| **Duración** | ≈66 s (250 palabras) · 9:16 |
 | **Estilo** | `map-explainer` de noche sobre Venezuela (hilo) + `engraving` animado para cada fantasma (sin IA) + vídeo real de lugares: Caracas, El Ávila, los Andes · subtítulos karaoke |
 | **Miniatura** | Andén de metro oscuro con una figura blanca al fondo. Texto: **ESTE EXISTIÓ** |
 | **Descripción (1.ª línea)** | ¿Con cuál te asustaban? 👇 Dime de qué estado eres |
@@ -13,7 +13,7 @@
 
 **NARRACIÓN**
 
-> En Venezuela hay un fantasma que solo persigue a los hombres infieles. Y el último de esta lista no es un cuento: existió. La Sayona. Una mujer mató a su marido por celos, y también a su propia madre. Ella, antes de morir, la maldijo. Desde entonces camina de noche buscando a los que engañan a su pareja. ¿Te portas bien? Entonces, tranquilo. El enano de la Catedral, en Caracas. Medianoche. Un hombrecito muy amable te pide fuego para el tabaco. Se lo das… y empieza a crecer, y a crecer, hasta que es más alto que la torre. En los Andes, la Loca Luz Caraballo. Perdió a sus hijos y perdió la cabeza. Cuentan que su espíritu aún los busca por los caminos de Mérida, y allí tiene hasta un monumento. La novia del metro. Estación Colegio de Ingenieros, de madrugada, todo cerrado. Los vigilantes cuentan que en las cámaras se ve una figura blanca que cruza el andén y se mete en el túnel. Y ahora, el de verdad: el doctor Knoche. Un médico alemán que vivía en la montaña, entre Caracas y el mar. Inventó un líquido que convertía a los muertos en momias sin sacarles los órganos. A uno lo tuvieron casi cuarenta años sentado en su escritorio. Él mismo acabó en su mausoleo. Y cuando murió su última enfermera, lo cerraron y, según cuentan, tiraron la llave al mar. La fórmula nunca apareció. ¿Con cuál te asustaban a ti? Dime de qué país eres.
+> En Venezuela hay un fantasma que solo persigue a los hombres infieles. Y el último de esta lista no es un cuento: existió. La Sayona. Una mujer mató a su marido por celos, y también a su propia madre. La madre, antes de morir, la maldijo. Desde entonces camina de noche buscando a los que engañan a su pareja. ¿Te portas bien? Entonces, tranquilo. El enano de la Catedral, en Caracas. Medianoche. Un hombrecito muy amable te pide fuego para el tabaco. Se lo das… y empieza a crecer, y a crecer, hasta que es más alto que la torre. En los Andes, la Loca Luz Caraballo. Perdió a sus hijos y perdió la cabeza. Cuentan que su espíritu aún los busca por los caminos de Mérida, y allí tiene hasta un monumento. La novia del metro. Estación Colegio de Ingenieros, de madrugada, todo cerrado. Los vigilantes cuentan que en las cámaras se ve una figura blanca que cruza el andén y se mete en el túnel. Y ahora, el de verdad: el doctor Knoche. Un médico alemán que vivía en la montaña, entre Caracas y el mar. Inventó un líquido que convertía a los muertos en momias sin sacarles los órganos. A uno lo tuvieron casi cuarenta años sentado en su escritorio. Él mismo acabó en su mausoleo. Y cuando murió su última enfermera, lo cerraron y, según cuentan, tiraron la llave al mar. La fórmula nunca apareció. ¿Con cuál te asustaban a ti? Dime de qué país eres.
 
 | # | Tiempo | Qué se ve | Texto en pantalla |
 |---|---|---|---|
