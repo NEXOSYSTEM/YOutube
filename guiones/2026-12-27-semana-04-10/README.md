@@ -19,7 +19,7 @@ Datos del estudio diario del Mac del 14 al 24 de diciembre (761 vídeos distinto
 
 | Lo que les funciona | Prueba | Dónde lo usamos | Qué hacemos mejor |
 |---|---|---|---|
-| Mapas de países en canales pequeños | «¿Cuántos países caben en México?»: 3,9 M con 5.460 suscriptores | Pozo (mar) | Ellos duran 30 s y sacan un 0,4 % de «me gusta» y comentarios. El nuestro pasa de 60 s, nombra 14 países y guarda una sorpresa |
+| Mapas de países en canales pequeños | «¿Cuántos países caben en México?»: 3,9 M con 5.460 suscriptores | Pozo (mar) | Ellos duran 30 s y sacan un 0,4 % de «me gusta» y comentarios. El nuestro pasa de 60 s, nombra más de una docena de países y guarda una sorpresa |
 | «… de cada país» | Leyendas de Mapsbray: 1,6 M. En nuestro canal, «Regalos» dio 5 suscriptores | Leyendas (dom) | Misterio abierto en la primera frase y resuelto en la última |
 | Animal conocido + «¿por qué…?» | Capibara: 416.000 con 1.260 suscriptores; barriga blanca: 315.000 con 270 | Perro (lun), capibara (jue) | Un experimento real, y quién sí caza al capibara |
 | «¿Qué pasa si…?» | Mediana de 1,6 M en el estudio del 14-dic | Vampiro (sáb) | Animal de Latinoamérica y un final que casi nadie cuenta |
