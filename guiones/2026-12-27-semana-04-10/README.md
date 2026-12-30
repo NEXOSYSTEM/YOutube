@@ -4,9 +4,9 @@
 
 | Día | Hora | Pieza | Tema | Palabras | Guion |
 |---|---|---|---|---|---|
-| **Dom 3** | **16:00** | Por qué tu perro da VUELTAS antes de tumbarse | Animales | 214 | [short-04](short-04-lun-perro-vueltas.md) |
-| **Lun 4** | 19:00 | Si cavas un POZO en tu país, ¿dónde sales? | Mapas | 213 | [short-05](short-05-mar-pozo-otro-lado.md) |
-| Mar 5 | 19:00 | Lo que esconde la JOROBA del camello | Animales / Reyes | 217 | [short-05b](short-05-mar-camellos-reyes.md) |
+| **Dom 3** | **16:00** | Por qué tu perro da VUELTAS antes de tumbarse | Animales | 238 | [short-04](short-04-lun-perro-vueltas.md) |
+| **Lun 4** | 19:00 | Si cavas un POZO en tu país, ¿dónde sales? | Mapas | 232 | [short-05](short-05-mar-pozo-otro-lado.md) |
+| Mar 5 | 19:00 | Lo que esconde la JOROBA del camello | Animales / Reyes | 247 | [short-05b](short-05-mar-camellos-reyes.md) |
 | Mié 6 | 19:00 | La casilla «No soy un ROBOT» te está mirando | Tecnología | 214 | [short-06](short-06-mie-no-soy-un-robot.md) |
 | Mié 6 | 21:00 | **Largo:** los 7 hackeos más increíbles de la historia | Tecnología / historia | 1.253 | [largo-06](largo-06-mie-7-hackeos.md) |
 | Jue 7 | 19:00 | Por qué casi NADIE se come al capibara | Animales | 217 | [short-07](short-07-jue-capibara.md) |
@@ -15,6 +15,26 @@
 | Dom 10 | 16:00 | La leyenda más TEMIDA de cada país de Latinoamérica | Países / leyendas | 215 | [short-10](short-10-dom-leyendas-cada-pais.md) |
 
 *Cambio del 27-dic: Luis quiere publicar también el domingo 27 y se adelanta QWERTY. El perro cubre el domingo 3, el pozo pasa al lunes 4 y el martes 5 lleva un guion nuevo.*
+
+## Publicación (30-dic-2026)
+
+Los 9 vídeos están subidos en privado y programados, comprobados en la API de YouTube el 30-dic: fecha, procesado, miniatura y subtítulos.
+
+| Se publica (España) | Vídeo | Duración | Enlace |
+|---|---|---|---|
+| Dom 3-ene, 16:00 | Perro | 61,3 s | https://youtu.be/jWty1ms1YdM |
+| Lun 4, 19:00 | Pozo | 63,3 s | https://youtu.be/ON7_oQVJ2hg |
+| Mar 5, 19:00 | Camellos | 64,6 s | https://youtu.be/pT3PabARgfQ |
+| Mié 6, 19:00 | Robot | 62,6 s | https://youtu.be/SIfc_9ZFdq0 |
+| Mié 6, 21:00 | Largo de los 7 hackeos | 6 min 26 s | https://youtu.be/DuXc45fEWRo |
+| Jue 7, 19:00 | Capibara | 60,6 s | https://youtu.be/Ht4CQbltqzA |
+| Vie 8, 19:00 | Cajero | 60,5 s | https://youtu.be/TwiEwh3rCA4 |
+| Sáb 9, 17:00 | Vampiro | 62,1 s | https://youtu.be/-_3bNALypFg |
+| Dom 10, 16:00 | Leyendas | 67,4 s | https://youtu.be/4hxCD9IcWnY |
+
+**A mano:** fijar el comentario de créditos al publicarse cada vídeo y poner el largo de hackeos como «Vídeo relacionado» en robot y cajero.
+
+**Para la próxima:** la voz lee a 3,7-3,9 palabras por segundo, no a 3,5. Para pasar de 60 s hacen falta unas 240 palabras.
 
 ## Qué hace la competencia ahora y qué mejoramos
 
